@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T14:12:15.085Z",
+  "generatedAt": "2026-11-28T15:26:40.808Z",
   "goal": 85000,
-  "equity": 29094.143508652236,
+  "equity": 29082.887724162378,
   "startingEquity": 30000,
-  "progressToGoal": -0.0164701180245048,
-  "returnPct": -0.0301952163782588,
-  "drawdown": 0.030593885571171604,
-  "openPositions": 0,
+  "progressToGoal": -0.016674768651593133,
+  "returnPct": -0.03057040919458741,
+  "drawdown": 0.030968924152524478,
+  "openPositions": 1,
   "last24h": {
     "closedTrades": 3,
     "wins": 0,
@@ -70,12 +70,12 @@
   "agents": {
     "trader": {
       "role": "5-minute paper trader",
-      "lastRunMinutesAgo": 2,
+      "lastRunMinutesAgo": 1,
       "healthy": true
     },
     "researcher": {
       "role": "Claude every 5h: loss analysis, backtest, rule adoption",
-      "lastRunHoursAgo": 0,
+      "lastRunHoursAgo": 1.2,
       "healthy": true,
       "sweep": {
         "at": "2026-11-28T09:31:19.406Z",
@@ -109,7 +109,7 @@
         }
       },
       "latestNote": {
-        "at": "2026-11-28T12:29:03.167Z",
+        "at": "2026-11-28T14:28:50.407Z",
         "tradesReviewed": 0,
         "losses": 0,
         "findings": 1,
@@ -185,7 +185,7 @@
         "id": "uptime",
         "label": "Trader ran in 95%+ of hours over the last 7 days",
         "pass": false,
-        "value": "85%"
+        "value": "84%"
       },
       {
         "id": "integrity",
@@ -198,23 +198,23 @@
   },
   "goalEstimate": {
     "goal": 85000,
-    "equity": 29094.143508652236,
+    "equity": 29082.887724162378,
     "windowDays": 30,
     "label": "Estimated time to $85,000 at the trailing 30-day growth rate (not a promise)",
     "status": "not-growing",
-    "spanDays": 7.591841261574515,
-    "dailyGrowth": -0.004030465217956469,
+    "spanDays": 7.643527870371386,
+    "dailyGrowth": -0.004053685788683259,
     "message": "Trailing growth is zero or negative, so no date can be estimated."
   },
   "scorecard": [
     {
       "id": "main",
       "label": "Main: horizontal",
-      "equity": 29094.143508652236,
+      "equity": 29082.887724162378,
       "initial": 30000,
       "netPnl": -905.8564913477652,
       "profitFactor": 0.13096876631675042,
-      "maxDrawdown": 0.030593885571171604,
+      "maxDrawdown": 0.030968924152524478,
       "winRate": 0.09090909090909091,
       "avgWin": 136.51857670178887,
       "avgLoss": -104.23750680495542,
@@ -222,9 +222,9 @@
       "fees": 251.6116131352558,
       "makerFills": 10,
       "takerFills": 12,
-      "openPositions": 0,
+      "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.030593885571171597
+      "drawdown": 0.030968924152524502
     },
     {
       "id": "trend-k2",
@@ -305,7 +305,7 @@
     {
       "id": "lab-hourly",
       "label": "Lab hourly per-market rules",
-      "equity": 28480.36202111537,
+      "equity": 28537.982032722604,
       "initial": 29975.046647868254,
       "netPnl": -1233.084569706082,
       "profitFactor": 0.5689745744799736,
@@ -319,7 +319,7 @@
       "takerFills": 25,
       "openPositions": 3,
       "pause": "normal",
-      "drawdown": 0.06565301140045521
+      "drawdown": 0.0637626883670479
     },
     {
       "id": "scout-daytrade",
@@ -362,21 +362,21 @@
     {
       "id": "daytrader-range",
       "label": "Day trader: buy 24h range low, sell near high, up to 50% per trade",
-      "equity": 28918.561593765473,
+      "equity": 28948.58425706466,
       "initial": 29865.26287940766,
-      "netPnl": -930.3686478951493,
-      "profitFactor": 0.5643788194870201,
+      "netPnl": -863.7264011669256,
+      "profitFactor": 0.5955823367782195,
       "maxDrawdown": 0.0823373488813251,
-      "winRate": 0.4166666666666667,
-      "avgWin": 241.07200598853984,
+      "winRate": 0.5,
+      "avgWin": 181.71461095298898,
       "avgLoss": -305.10409683397836,
-      "closedTrades": 12,
-      "fees": 347.47090609081084,
-      "makerFills": 18,
+      "closedTrades": 14,
+      "fees": 412.50963185578803,
+      "makerFills": 22,
       "takerFills": 6,
       "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.0351797406579798
+      "drawdown": 0.03241142006572906
     },
     {
       "id": "sr-scalper",
@@ -400,11 +400,11 @@
     {
       "id": "owner-sr",
       "label": "Owner style: buy near support, sell at resistance (about +1.8%), all 8 coins, 24h hold, about 28% per trade",
-      "equity": 29306.49504168937,
+      "equity": 29293.796551241852,
       "initial": 29282.647920248248,
       "netPnl": 23.847121441121374,
       "profitFactor": 1.0666282951631993,
-      "maxDrawdown": 0.01191296789289251,
+      "maxDrawdown": 0.012341105536806573,
       "winRate": 0.4444444444444444,
       "avgWin": 95.43998696420978,
       "avgLoss": -71.58256528314355,
@@ -412,9 +412,9 @@
       "fees": 149.79792006162668,
       "makerFills": 13,
       "takerFills": 5,
-      "openPositions": 0,
+      "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.011912967892892534
+      "drawdown": 0.012341105536806563
     },
     {
       "id": "owner-sr-quick",
@@ -457,11 +457,11 @@
     {
       "id": "owner-sr-trend",
       "label": "Owner style with market filter: only buys support when the coin is not in a downtrend",
-      "equity": 29090.146518638157,
+      "equity": 29077.5417719034,
       "initial": 29292.32891698057,
       "netPnl": -202.18239834240782,
       "profitFactor": 0.4065747021900644,
-      "maxDrawdown": 0.01191296789289272,
+      "maxDrawdown": 0.012341105536806864,
       "winRate": 0.2,
       "avgWin": 138.5216449273544,
       "avgLoss": -85.17601081744056,
@@ -469,14 +469,14 @@
       "fees": 105.24226867723765,
       "makerFills": 6,
       "takerFills": 4,
-      "openPositions": 0,
+      "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.011912967892892756
+      "drawdown": 0.012341105536806896
     }
   ],
   "drawdownPause": {
     "state": "normal",
-    "drawdown": 0.030593885571171597,
+    "drawdown": 0.030968924152524502,
     "peak": 30012.337528729568,
     "sizeMultiplier": 1,
     "triggeredAt": null,
