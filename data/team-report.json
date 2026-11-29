@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T00:32:12.189Z",
+  "generatedAt": "2026-11-29T02:04:42.344Z",
   "goal": 85000,
   "equity": 29011.543594157607,
   "startingEquity": 30000,
@@ -70,15 +70,15 @@
   "agents": {
     "trader": {
       "role": "5-minute paper trader",
-      "lastRunMinutesAgo": 2,
+      "lastRunMinutesAgo": 4,
       "healthy": true
     },
     "researcher": {
       "role": "Claude every 5h: loss analysis, backtest, rule adoption",
-      "lastRunHoursAgo": 0,
+      "lastRunHoursAgo": 1.5,
       "healthy": true,
       "sweep": {
-        "at": "2026-11-28T09:31:19.406Z",
+        "at": "2026-11-29T01:59:30.280Z",
         "source": "data/history 1h (1 year)",
         "days": 365,
         "rulesTested": 54,
@@ -87,8 +87,8 @@
           "coinsInUptrend": [],
           "share": 0,
           "state": "down",
-          "btc7dPct": 1.77,
-          "btc30dPct": -26.33
+          "btc7dPct": -1.28,
+          "btc30dPct": -23.74
         },
         "best": {
           "config": {
@@ -143,7 +143,7 @@
         "id": "history",
         "label": "28+ days of forward paper trading with the research team",
         "pass": false,
-        "value": "7.8 days"
+        "value": "7.9 days"
       },
       {
         "id": "sample",
@@ -185,7 +185,7 @@
         "id": "uptime",
         "label": "Trader ran in 95%+ of hours over the last 7 days",
         "pass": false,
-        "value": "80%"
+        "value": "93%"
       },
       {
         "id": "integrity",
@@ -202,8 +202,8 @@
     "windowDays": 30,
     "label": "Estimated time to $85,000 at the trailing 30-day growth rate (not a promise)",
     "status": "not-growing",
-    "spanDays": 8.022363298609854,
-    "dailyGrowth": -0.004167564085477915,
+    "spanDays": 8.086601203704873,
+    "dailyGrowth": -0.004134526549250395,
     "message": "Trailing growth is zero or negative, so no date can be estimated."
   },
   "scorecard": [
@@ -305,7 +305,7 @@
     {
       "id": "lab-hourly",
       "label": "Lab hourly per-market rules",
-      "equity": 28477.03107045609,
+      "equity": 28514.713515193373,
       "initial": 29975.046647868254,
       "netPnl": -1417.4011586081494,
       "profitFactor": 0.5345355348604205,
@@ -319,7 +319,7 @@
       "takerFills": 25,
       "openPositions": 3,
       "pause": "normal",
-      "drawdown": 0.065762288934054
+      "drawdown": 0.06452605188280991
     },
     {
       "id": "scout-daytrade",
@@ -362,7 +362,7 @@
     {
       "id": "daytrader-range",
       "label": "Day trader: buy 24h range low, sell near high, up to 50% per trade",
-      "equity": 28853.70793474861,
+      "equity": 28884.575256694403,
       "initial": 29865.26287940766,
       "netPnl": -863.7264011669256,
       "profitFactor": 0.5955823367782195,
@@ -376,7 +376,7 @@
       "takerFills": 6,
       "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.03734347635794
+      "drawdown": 0.03631363891362693
     },
     {
       "id": "sr-scalper",
