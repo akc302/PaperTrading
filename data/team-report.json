@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T04:07:06.132Z",
+  "generatedAt": "2026-11-29T05:21:41.819Z",
   "goal": 85000,
   "equity": 29011.543594157607,
   "startingEquity": 30000,
@@ -9,12 +9,12 @@
   "drawdown": 0.033346084210000036,
   "openPositions": 0,
   "last24h": {
-    "closedTrades": 4,
+    "closedTrades": 3,
     "wins": 0,
     "winRate": 0,
-    "netPnl": -341.5970118656138,
-    "grossFees": 111.15963816870169,
-    "rebatesCredited": 27.789909542175423
+    "netPnl": -308.3976677933628,
+    "grossFees": 97.76741512833289,
+    "rebatesCredited": 24.44185378208322
   },
   "allTime": {
     "closedTrades": 12,
@@ -70,12 +70,12 @@
   "agents": {
     "trader": {
       "role": "5-minute paper trader",
-      "lastRunMinutesAgo": 2,
+      "lastRunMinutesAgo": 1,
       "healthy": true
     },
     "researcher": {
       "role": "Claude every 5h: loss analysis, backtest, rule adoption",
-      "lastRunHoursAgo": 0,
+      "lastRunHoursAgo": 1.2,
       "healthy": true,
       "sweep": {
         "at": "2026-11-29T01:59:30.280Z",
@@ -109,9 +109,9 @@
         }
       },
       "latestNote": {
-        "at": "2026-11-29T02:29:11.469Z",
-        "tradesReviewed": 0,
-        "losses": 0,
+        "at": "2026-11-29T04:29:26.025Z",
+        "tradesReviewed": 1,
+        "losses": 1,
         "findings": 1,
         "changes": 1,
         "adopted": false,
@@ -185,7 +185,7 @@
         "id": "uptime",
         "label": "Trader ran in 95%+ of hours over the last 7 days",
         "pass": false,
-        "value": "92%"
+        "value": "91%"
       },
       {
         "id": "integrity",
@@ -202,8 +202,8 @@
     "windowDays": 30,
     "label": "Estimated time to $85,000 at the trailing 30-day growth rate (not a promise)",
     "status": "not-growing",
-    "spanDays": 8.171598749999648,
-    "dailyGrowth": -0.004091609038402888,
+    "spanDays": 8.223400682870437,
+    "dailyGrowth": -0.004065887103054666,
     "message": "Trailing growth is zero or negative, so no date can be estimated."
   },
   "scorecard": [
@@ -305,21 +305,21 @@
     {
       "id": "lab-hourly",
       "label": "Lab hourly per-market rules",
-      "equity": 28436.605694227703,
+      "equity": 28477.588325329525,
       "initial": 29975.046647868254,
-      "netPnl": -1417.4011586081494,
-      "profitFactor": 0.5345355348604205,
+      "netPnl": -1452.6224612995718,
+      "profitFactor": 0.5284235631171953,
       "maxDrawdown": 0.07173795187731005,
-      "winRate": 0.3157894736842105,
+      "winRate": 0.3076923076923077,
       "avgWin": 135.64431214621808,
-      "avgLoss": -117.12049632164486,
-      "closedTrades": 38,
-      "fees": 704.9689056581752,
-      "makerFills": 51,
+      "avgLoss": -114.08719285385885,
+      "closedTrades": 39,
+      "fees": 711.402406134094,
+      "makerFills": 53,
       "takerFills": 25,
       "openPositions": 3,
       "pause": "normal",
-      "drawdown": 0.06708851254434356
+      "drawdown": 0.06574400723480844
     },
     {
       "id": "scout-daytrade",
@@ -362,7 +362,7 @@
     {
       "id": "daytrader-range",
       "label": "Day trader: buy 24h range low, sell near high, up to 50% per trade",
-      "equity": 28899.493089143052,
+      "equity": 28965.63236715227,
       "initial": 29865.26287940766,
       "netPnl": -863.7264011669256,
       "profitFactor": 0.5955823367782195,
@@ -376,7 +376,7 @@
       "takerFills": 6,
       "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.03581592996205063
+      "drawdown": 0.03360930169824017
     },
     {
       "id": "sr-scalper",
