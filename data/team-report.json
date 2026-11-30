@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T06:32:17.682Z",
+  "generatedAt": "2026-11-30T07:46:42.617Z",
   "goal": 85000,
   "equity": 28720.914866226638,
   "startingEquity": 30000,
@@ -70,12 +70,12 @@
   "agents": {
     "trader": {
       "role": "5-minute paper trader",
-      "lastRunMinutesAgo": 2,
+      "lastRunMinutesAgo": 1,
       "healthy": true
     },
     "researcher": {
       "role": "Claude every 5h: loss analysis, backtest, rule adoption",
-      "lastRunHoursAgo": 0,
+      "lastRunHoursAgo": 1.2,
       "healthy": true,
       "sweep": {
         "at": "2026-11-30T01:58:15.511Z",
@@ -202,8 +202,8 @@
     "windowDays": 30,
     "label": "Estimated time to $85,000 at the trailing 30-day growth rate (not a promise)",
     "status": "not-growing",
-    "spanDays": 9.272426874999095,
-    "dailyGrowth": -0.004688046682514546,
+    "spanDays": 9.324104363427118,
+    "dailyGrowth": -0.004662124529738243,
     "message": "Trailing growth is zero or negative, so no date can be estimated."
   },
   "scorecard": [
@@ -362,7 +362,7 @@
     {
       "id": "daytrader-range",
       "label": "Day trader: buy 24h range low, sell near high, up to 50% per trade",
-      "equity": 29378.375912487583,
+      "equity": 29262.37011152093,
       "initial": 29865.26287940766,
       "netPnl": -699.5894300073517,
       "profitFactor": 0.6724352501949844,
@@ -376,7 +376,7 @@
       "takerFills": 6,
       "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.019838791945845924
+      "drawdown": 0.023709134757016526
     },
     {
       "id": "sr-scalper",
