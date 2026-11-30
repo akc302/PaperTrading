@@ -1334,6 +1334,19 @@
       ],
       "adopted": false,
       "nextIdea": "Market-wide drop filter variant; switch check at 8 in a row."
+    },
+    {
+      "at": "2026-11-30T16:28:23.099Z",
+      "tradesReviewed": 0,
+      "losses": 0,
+      "findings": [
+        "No closes since 14:27Z. Owner decision 30 Nov ~15:40Z: main switched to daytrader-range rules (rulesVersion owner-range-main-v1; owner-sr was 2 wins in 12). Main has since opened LINK, BTC and XRP on the range rules. range-12h challenger added."
+      ],
+      "changes": [
+        "Main rules: owner-sr -> daytrader-range (PR #91, caps unchanged)."
+      ],
+      "adopted": true,
+      "nextIdea": "Judge main on range rules over its next 10 trades vs owner-sr and range-12h."
     }
   ]
 }
