@@ -28,6 +28,8 @@ export function seedChallengers(state){
   {id:'owner-sr-swing',label:'Owner style, swing: within 3.5% of support, bigger target, 48h hold',source:'researcher',keepAlive:true,caps:{maxAllocation:0.28},rules:{strategy:'horizontal',proximity:0.025,rewardRisk:1.2,maxHoldHours:48,lookback:120,stopBuffer:0.008,regimeFilter:false,patternRequired:false,entryOrder:'limit',mlWeights:undefined,mlThreshold:undefined,trailAtrMultiplier:undefined},productConfigs:{}},
   {id:'owner-sr-trend',label:'Owner style with market filter: only buys support when the coin is not in a downtrend',source:'researcher',keepAlive:true,caps:{maxAllocation:0.28},rules:{strategy:'horizontal',proximity:0.025,rewardRisk:0.8,maxHoldHours:24,lookback:72,stopBuffer:0.006,stopAtr:1,regimeFilter:true,patternRequired:false,entryOrder:'limit',mlWeights:undefined,mlThreshold:undefined,trailAtrMultiplier:undefined},productConfigs:{}},
   {id:'sr-scalper',label:'Support/resistance scalper v2: within 1.2% of support, 0.8R target, 4h hold (1h hold lost 17 of 18), 1/4 risk',source:'researcher',keepAlive:true,riskScale:0.25,rules:{strategy:'horizontal',proximity:0.012,rewardRisk:0.8,maxHoldHours:4,lookback:96,stopBuffer:0.012,patternRequired:false,regimeFilter:false,entryOrder:'limit',mlWeights:undefined,mlThreshold:undefined,trailAtrMultiplier:undefined},productConfigs:{}},
+  // Owner request (30 Nov): more range-family evidence, faster. Quarter size until proven.
+  {id:'range-12h',label:'Range, 12h window: buy 12h low zone, sell near 12h high, 12h hold, 1/4 risk',source:'researcher',keepAlive:true,riskScale:0.25,rules:{strategy:'range',rangeHours:12,rangeEntry:0.3,rangeExit:0.8,rangeStopPct:0.02,rangeMinWidth:0.012,rewardRisk:0.3,maxHoldHours:12,patternRequired:false,regimeFilter:false,entryOrder:'limit',mlWeights:undefined,mlThreshold:undefined,trailAtrMultiplier:undefined},productConfigs:{}},
   {id:'daytrader-range',label:'Day trader: buy 24h range low, sell near high, up to 50% per trade',source:'researcher',keepAlive:true,caps:{maxAllocation:0.5,maxExposure:1},rules:{strategy:'range',rangeHours:24,rangeEntry:0.35,rangeExit:0.8,rangeStopPct:0.02,rangeMinWidth:0.015,rewardRisk:0.3,maxHoldHours:24,patternRequired:false,regimeFilter:false,entryOrder:'limit',mlWeights:undefined,mlThreshold:undefined,trailAtrMultiplier:undefined},productConfigs:{}},
  ];
 }
@@ -89,7 +91,7 @@ export const OWNER_SR_VERSION='owner-sr-main-v1';
 /** Owner request (26 Nov 2026): the main PAPER account trades the owner-sr rules (buy near support, sell at resistance,
  * all coins) right away. Copies only entry/exit rules from the owner-sr seed; risk caps unchanged and checked. */
 export function ownerSwitchToSR(state,now=Date.now()/1000){
- if(!state.rulesVersion||state.rulesVersion===OWNER_SR_VERSION||!state.config)return false;
+ if(!state.rulesVersion||state.rulesVersion===OWNER_SR_VERSION||String(state.rulesVersion).startsWith('owner-range')||!state.config)return false;
  const seed=seedChallengers(state).find(c=>c.id==='owner-sr');if(!seed)return false;
  const CAPS=['riskPct','maxTotalRisk','maxAllocation','maxOpenPositions','maxDailyLoss'],before=CAPS.map(k=>state.config?.[k]),next={...state.config};
  for(const k of RULE_KEYS)delete next[k];
@@ -99,4 +101,17 @@ export function ownerSwitchToSR(state,now=Date.now()/1000){
  state.rulesHistory=[{at:new Date(now*1000).toISOString(),event:'owner-switch-to-sr',reason:'Owner request: main account trades the owner-sr support/resistance rules.',previous:{rulesVersion:state.rulesVersion,config:state.config,productConfigs:state.productConfigs}},...(state.rulesHistory??[])].slice(0,200);
  state.config=next;state.productConfigs=Object.fromEntries(Object.entries(state.productConfigs??{}).map(([p,c])=>[p,Object.fromEntries(Object.entries(c).filter(([k])=>!RULE_KEYS.includes(k)))]));
  state.rulesVersion=OWNER_SR_VERSION;return true;
+}
+export const OWNER_RANGE_VERSION='owner-range-main-v1';
+/** Owner request (30 Nov 2026): after owner-sr lost 10 of 12, the main PAPER account trades the daytrader-range rules
+ * (5 of 5 wins). Copies only entry/exit rules; main risk caps unchanged and checked. One-time, version-gated. */
+export function ownerSwitchToRange(state,now=Date.now()/1000){
+ if(state.rulesVersion!==OWNER_SR_VERSION||!state.config)return false;
+ const seed=seedChallengers(state).find(c=>c.id==='daytrader-range');if(!seed)return false;
+ const CAPS=['riskPct','maxTotalRisk','maxAllocation','maxOpenPositions','maxDailyLoss'],before=CAPS.map(k=>state.config[k]),next={...state.config};
+ for(const k of RULE_KEYS)delete next[k];
+ for(const [k,v] of Object.entries(seed.rules))if(v!==undefined)next[k]=v;
+ if(JSON.stringify(CAPS.map(k=>next[k]))!==JSON.stringify(before))throw Error('Risk cap mutation refused');
+ state.rulesHistory=[{at:new Date(now*1000).toISOString(),event:'owner-switch-to-range',reason:'Owner request: owner-sr rules 2 wins in 12; daytrader-range 5 of 5.',previous:{rulesVersion:state.rulesVersion,config:state.config}},...(state.rulesHistory??[])].slice(0,200);
+ state.config=next;state.rulesVersion=OWNER_RANGE_VERSION;return true;
 }
