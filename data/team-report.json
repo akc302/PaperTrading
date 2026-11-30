@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T00:24:29.998Z",
+  "generatedAt": "2026-11-30T02:05:35.771Z",
   "goal": 85000,
   "equity": 28720.914866226638,
   "startingEquity": 30000,
@@ -70,15 +70,15 @@
   "agents": {
     "trader": {
       "role": "5-minute paper trader",
-      "lastRunMinutesAgo": 4,
+      "lastRunMinutesAgo": 5,
       "healthy": true
     },
     "researcher": {
       "role": "Claude every 5h: loss analysis, backtest, rule adoption",
-      "lastRunHoursAgo": 0.1,
+      "lastRunHoursAgo": 1.8,
       "healthy": true,
       "sweep": {
-        "at": "2026-11-29T08:51:12.577Z",
+        "at": "2026-11-30T01:58:15.511Z",
         "source": "data/history 1h (1 year)",
         "days": 365,
         "rulesTested": 54,
@@ -87,8 +87,8 @@
           "coinsInUptrend": [],
           "share": 0,
           "state": "down",
-          "btc7dPct": -1.28,
-          "btc30dPct": -23.74
+          "btc7dPct": -2,
+          "btc30dPct": -22.34
         },
         "best": {
           "config": {
@@ -109,13 +109,13 @@
         }
       },
       "latestNote": {
-        "at": "2026-11-29T22:29:26.908Z",
-        "tradesReviewed": 11,
-        "losses": 11,
-        "findings": 2,
+        "at": "2026-11-30T00:29:16.939Z",
+        "tradesReviewed": 0,
+        "losses": 0,
+        "findings": 1,
         "changes": 1,
         "adopted": false,
-        "nextIdea": "Market-wide drop filter: no new support buys when 4+ of 8 coins fell over 1.5% in the last 6h (would have skipped the 21:00Z cluster). Test as a variant next run."
+        "nextIdea": "Unchanged."
       }
     },
     "verifier": {
@@ -143,7 +143,7 @@
         "id": "history",
         "label": "28+ days of forward paper trading with the research team",
         "pass": false,
-        "value": "8.8 days"
+        "value": "8.9 days"
       },
       {
         "id": "sample",
@@ -185,7 +185,7 @@
         "id": "uptime",
         "label": "Trader ran in 95%+ of hours over the last 7 days",
         "pass": false,
-        "value": "80%"
+        "value": "92%"
       },
       {
         "id": "integrity",
@@ -202,8 +202,8 @@
     "windowDays": 30,
     "label": "Estimated time to $85,000 at the trailing 30-day growth rate (not a promise)",
     "status": "not-growing",
-    "spanDays": 9.01701386573966,
-    "dailyGrowth": -0.0048205182000674585,
+    "spanDays": 9.0872195717582,
+    "dailyGrowth": -0.004783365232632675,
     "message": "Trailing growth is zero or negative, so no date can be estimated."
   },
   "scorecard": [
@@ -362,7 +362,7 @@
     {
       "id": "daytrader-range",
       "label": "Day trader: buy 24h range low, sell near high, up to 50% per trade",
-      "equity": 29351.010698561713,
+      "equity": 29236.647799620685,
       "initial": 29865.26287940766,
       "netPnl": -699.5894300073517,
       "profitFactor": 0.6724352501949844,
@@ -376,7 +376,7 @@
       "takerFills": 6,
       "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.020751787314280845
+      "drawdown": 0.024567317400644995
     },
     {
       "id": "sr-scalper",
