@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T00:41:56.485Z",
+  "generatedAt": "2026-12-01T02:03:13.082Z",
   "goal": 85000,
-  "equity": 28761.815162298743,
+  "equity": 28763.31734434228,
   "startingEquity": 30000,
-  "progressToGoal": -0.022512451594568317,
-  "returnPct": -0.04127282792337525,
+  "progressToGoal": -0.022485139193776756,
+  "returnPct": -0.04122275518859072,
   "drawdown": 0.05219326986825234,
   "openPositions": 3,
   "last24h": {
@@ -70,15 +70,15 @@
   "agents": {
     "trader": {
       "role": "5-minute paper trader",
-      "lastRunMinutesAgo": 1,
+      "lastRunMinutesAgo": 3,
       "healthy": true
     },
     "researcher": {
       "role": "Claude every 5h: loss analysis, backtest, rule adoption",
-      "lastRunHoursAgo": 1.2,
+      "lastRunHoursAgo": 2.6,
       "healthy": true,
       "sweep": {
-        "at": "2026-11-30T10:01:59.769Z",
+        "at": "2026-12-01T01:56:29.039Z",
         "source": "data/history 1h (1 year)",
         "days": 365,
         "rulesTested": 54,
@@ -87,8 +87,8 @@
           "coinsInUptrend": [],
           "share": 0,
           "state": "down",
-          "btc7dPct": -2,
-          "btc30dPct": -22.34
+          "btc7dPct": -2.7,
+          "btc30dPct": -23.1
         },
         "best": {
           "config": {
@@ -143,7 +143,7 @@
         "id": "history",
         "label": "28+ days of forward paper trading with the research team",
         "pass": false,
-        "value": "9.8 days"
+        "value": "9.9 days"
       },
       {
         "id": "sample",
@@ -185,7 +185,7 @@
         "id": "uptime",
         "label": "Trader ran in 95%+ of hours over the last 7 days",
         "pass": false,
-        "value": "81%"
+        "value": "93%"
       },
       {
         "id": "integrity",
@@ -198,19 +198,19 @@
   },
   "goalEstimate": {
     "goal": 85000,
-    "equity": 28761.815162298743,
+    "equity": 28763.31734434228,
     "windowDays": 30,
     "label": "Estimated time to $85,000 at the trailing 30-day growth rate (not a promise)",
     "status": "not-growing",
-    "spanDays": 10.029125983795081,
-    "dailyGrowth": -0.004193814380884953,
+    "spanDays": 10.085568078703902,
+    "dailyGrowth": -0.004165236644303683,
     "message": "Trailing growth is zero or negative, so no date can be estimated."
   },
   "scorecard": [
     {
       "id": "main",
       "label": "Main: range",
-      "equity": 28761.815162298743,
+      "equity": 28763.31734434228,
       "initial": 30000,
       "netPnl": -1274.989317973934,
       "profitFactor": 0.20094667146847367,
@@ -224,7 +224,7 @@
       "takerFills": 18,
       "openPositions": 3,
       "pause": "normal",
-      "drawdown": 0.04166694331068854
+      "drawdown": 0.04161689115989897
     },
     {
       "id": "trend-k2",
@@ -400,7 +400,7 @@
     {
       "id": "owner-sr",
       "label": "Owner style: buy near support, sell at resistance (about +1.8%), all 8 coins, 24h hold, about 28% per trade",
-      "equity": 28766.887069536755,
+      "equity": 28771.266495580072,
       "initial": 29282.647920248248,
       "netPnl": -481.8335825508832,
       "profitFactor": 0.5501724765212537,
@@ -414,7 +414,7 @@
       "takerFills": 12,
       "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.030106192259953368
+      "drawdown": 0.029958537138611963
     },
     {
       "id": "owner-sr-quick",
@@ -476,7 +476,7 @@
     {
       "id": "range-12h",
       "label": "Range, 12h window: buy 12h low zone, sell near 12h high, 12h hold, 1/4 risk",
-      "equity": 28825.9975022082,
+      "equity": 28824.71336875117,
       "initial": 28588.414338787203,
       "netPnl": 187.9985017538507,
       "profitFactor": "no losses",
@@ -490,12 +490,12 @@
       "takerFills": 0,
       "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.0010304363090790636
+      "drawdown": 0.0010749381598542662
     }
   ],
   "drawdownPause": {
     "state": "normal",
-    "drawdown": 0.04166694331068854,
+    "drawdown": 0.04161689115989897,
     "peak": 30012.337528729568,
     "sizeMultiplier": 1,
     "triggeredAt": null,
