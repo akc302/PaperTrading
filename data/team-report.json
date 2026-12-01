@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T02:03:13.082Z",
+  "generatedAt": "2026-12-01T02:07:20.397Z",
   "goal": 85000,
-  "equity": 28763.31734434228,
+  "equity": 28822.025207796607,
   "startingEquity": 30000,
-  "progressToGoal": -0.022485139193776756,
-  "returnPct": -0.04122275518859072,
+  "progressToGoal": -0.021417723494607147,
+  "returnPct": -0.039265826406779766,
   "drawdown": 0.05219326986825234,
   "openPositions": 3,
   "last24h": {
@@ -70,12 +70,12 @@
   "agents": {
     "trader": {
       "role": "5-minute paper trader",
-      "lastRunMinutesAgo": 3,
+      "lastRunMinutesAgo": 2,
       "healthy": true
     },
     "researcher": {
       "role": "Claude every 5h: loss analysis, backtest, rule adoption",
-      "lastRunHoursAgo": 2.6,
+      "lastRunHoursAgo": 0,
       "healthy": true,
       "sweep": {
         "at": "2026-12-01T01:56:29.039Z",
@@ -198,19 +198,19 @@
   },
   "goalEstimate": {
     "goal": 85000,
-    "equity": 28763.31734434228,
+    "equity": 28822.025207796607,
     "windowDays": 30,
     "label": "Estimated time to $85,000 at the trailing 30-day growth rate (not a promise)",
     "status": "not-growing",
-    "spanDays": 10.085568078703902,
-    "dailyGrowth": -0.004165236644303683,
+    "spanDays": 10.088430520834194,
+    "dailyGrowth": -0.0039627671241633244,
     "message": "Trailing growth is zero or negative, so no date can be estimated."
   },
   "scorecard": [
     {
       "id": "main",
       "label": "Main: range",
-      "equity": 28763.31734434228,
+      "equity": 28822.025207796607,
       "initial": 30000,
       "netPnl": -1274.989317973934,
       "profitFactor": 0.20094667146847367,
@@ -224,7 +224,7 @@
       "takerFills": 18,
       "openPositions": 3,
       "pause": "normal",
-      "drawdown": 0.04161689115989897
+      "drawdown": 0.039660766836089434
     },
     {
       "id": "trend-k2",
@@ -400,7 +400,7 @@
     {
       "id": "owner-sr",
       "label": "Owner style: buy near support, sell at resistance (about +1.8%), all 8 coins, 24h hold, about 28% per trade",
-      "equity": 28771.266495580072,
+      "equity": 28809.80544476123,
       "initial": 29282.647920248248,
       "netPnl": -481.8335825508832,
       "profitFactor": 0.5501724765212537,
@@ -414,7 +414,7 @@
       "takerFills": 12,
       "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.029958537138611963
+      "drawdown": 0.028659172070808148
     },
     {
       "id": "owner-sr-quick",
@@ -476,7 +476,7 @@
     {
       "id": "range-12h",
       "label": "Range, 12h window: buy 12h low zone, sell near 12h high, 12h hold, 1/4 risk",
-      "equity": 28824.71336875117,
+      "equity": 28841.241800694843,
       "initial": 28588.414338787203,
       "netPnl": 187.9985017538507,
       "profitFactor": "no losses",
@@ -490,12 +490,12 @@
       "takerFills": 0,
       "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.0010749381598542662
+      "drawdown": 0.000502142701657271
     }
   ],
   "drawdownPause": {
     "state": "normal",
-    "drawdown": 0.04161689115989897,
+    "drawdown": 0.039660766836089434,
     "peak": 30012.337528729568,
     "sizeMultiplier": 1,
     "triggeredAt": null,

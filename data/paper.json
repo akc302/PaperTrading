@@ -350331,8 +350331,8 @@
   "strategyLab": {
     "version": 2,
     "experiment": "rolling-v2",
-    "inputHash": "52b2c466f9589524eb95b5862a1a40acbe51f8101acb56d1d57711a6b97cd6c7",
-    "updatedAt": "2026-11-30T23:27:36.309Z",
+    "inputHash": "b6fe9fefbd47deaee118c18743b94a6abcc35f262f0867113be51c80845e21b2",
+    "updatedAt": "2026-12-01T02:06:59.342Z",
     "mode": "rolling-adoption",
     "trend": {
       "experiment": "trend-2y-v1",
@@ -350502,16 +350502,16 @@
         "avgLoss": -90.33799351509481
       },
       "window": {
-        "start": "2025-03-10T00:00:00.000Z",
-        "selectionEnd": "2026-05-25T04:12:00.000Z",
-        "end": "2026-11-30T06:00:00.000Z"
+        "start": "2025-03-11T00:00:00.000Z",
+        "selectionEnd": "2026-05-26T00:00:00.000Z",
+        "end": "2026-12-01T00:00:00.000Z"
       },
       "candidatesTried": 6,
       "reason": "trend-k2-top2 ranked first on the earlier 70% but did not clear the unseen-window checks; recorded, not adopted."
     },
     "outcomes": {
       "periodStart": "1970-01-01T00:00:00.000Z",
-      "periodEnd": "2026-11-30T23:27:36.309Z",
+      "periodEnd": "2026-12-01T02:06:59.342Z",
       "closedTrades": 19,
       "wins": 3,
       "losses": 16,
@@ -350679,204 +350679,204 @@
         "changes": {
           "regimeFilter": true,
           "mlWeights": [
-            -2.139962794636202,
-            -0.031056237603998085,
-            -0.0777861872544849,
-            -0.04600267772666274,
-            -0.3701737579882365,
-            -0.15038353881790964,
-            -0.20617586725976556
+            -2.142474493040026,
+            -0.02999999473331284,
+            -0.07856625218823501,
+            -0.04636592873248353,
+            -0.3696790679291536,
+            -0.14665213817735626,
+            -0.20589509259233316
           ],
-          "mlThreshold": 0.10091366703712278
+          "mlThreshold": 0.10081721104914135
         },
         "development": [
           {
             "id": "regime-block+ml-filter",
             "folds": [
               {
-                "returnPct": 0.002657856996036571,
-                "drawdown": 0.00941942693847607,
+                "returnPct": 0.002687689563539061,
+                "drawdown": 0.009407092971645542,
                 "closedTrades": 6,
                 "winRate": 0.6666666666666666,
-                "netPnl": 26.5785699603669,
-                "grossFees": 71.08306401057187,
-                "rebatesCredited": 17.77076600264297,
-                "expectancy": 4.42976166006115
+                "netPnl": 26.87689563539167,
+                "grossFees": 71.08451552438495,
+                "rebatesCredited": 17.77112888109624,
+                "expectancy": 4.479482605898611
               },
               {
-                "returnPct": -0.02123321372312457,
-                "drawdown": 0.02276948030207999,
+                "returnPct": -0.02121787838756245,
+                "drawdown": 0.022754136030893244,
                 "closedTrades": 7,
                 "winRate": 0.14285714285714285,
-                "netPnl": -212.3321372312439,
-                "grossFees": 88.40206030582505,
-                "rebatesCredited": 22.10051507645626,
-                "expectancy": -30.33316246160627
+                "netPnl": -212.17878387562564,
+                "grossFees": 88.40360470463031,
+                "rebatesCredited": 22.100901176157578,
+                "expectancy": -30.311254839375092
               }
             ],
-            "score": -0.04400269402520456,
+            "score": -0.04397201441845569,
             "eligible": true
           },
           {
             "id": "regime-block",
             "folds": [
               {
-                "returnPct": 0.0006055529113727971,
-                "drawdown": 0.00941942693847607,
+                "returnPct": 0.0006403820000708947,
+                "drawdown": 0.009407092971645542,
                 "closedTrades": 6,
                 "winRate": 0.6666666666666666,
-                "netPnl": 6.055529113729496,
-                "grossFees": 71.0522447776649,
-                "rebatesCredited": 17.763061194416224,
-                "expectancy": 1.0092548522882494
+                "netPnl": 6.40382000071007,
+                "grossFees": 71.05377132370717,
+                "rebatesCredited": 17.76344283092679,
+                "expectancy": 1.0673033334516784
               },
               {
-                "returnPct": -0.020887913666393615,
-                "drawdown": 0.02714213496740499,
+                "returnPct": -0.020826097389982715,
+                "drawdown": 0.027079844644846127,
                 "closedTrades": 9,
                 "winRate": 0.3333333333333333,
-                "netPnl": -208.879136663937,
-                "grossFees": 113.9630685539253,
-                "rebatesCredited": 28.490767138481324,
-                "expectancy": -23.20879296265967
+                "netPnl": -208.26097389982775,
+                "grossFees": 113.96916976167793,
+                "rebatesCredited": 28.492292440419483,
+                "expectancy": -23.14010821109197
               }
             ],
-            "score": -0.0480300486337986,
+            "score": -0.04790594203482884,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold+regime-block",
             "folds": [
               {
-                "returnPct": -0.008371815656042418,
-                "drawdown": 0.01887798474806597,
+                "returnPct": -0.008384830036940912,
+                "drawdown": 0.018852425966641568,
                 "closedTrades": 8,
                 "winRate": 0.375,
-                "netPnl": -83.71815656042196,
-                "grossFees": 100.52591576463868,
-                "rebatesCredited": 25.13147894115967,
-                "expectancy": -10.464769570052745
+                "netPnl": -83.84830036941004,
+                "grossFees": 100.52447352436822,
+                "rebatesCredited": 25.131118381092055,
+                "expectancy": -10.481037546176255
               },
               {
-                "returnPct": -0.02572376285147093,
-                "drawdown": 0.029278826442227103,
+                "returnPct": -0.025662722475820736,
+                "drawdown": 0.029218008798497154,
                 "closedTrades": 6,
                 "winRate": 0.16666666666666666,
-                "netPnl": -257.23762851470985,
-                "grossFees": 77.17298556632544,
-                "rebatesCredited": 19.29324639158136,
-                "expectancy": -42.87293808578497
+                "netPnl": -256.62722475820715,
+                "grossFees": 77.17961323899053,
+                "rebatesCredited": 19.29490330974763,
+                "expectancy": -42.771204126367856
               }
             ],
-            "score": -0.05500258929369803,
+            "score": -0.05488073127431789,
             "eligible": true
           },
           {
             "id": "current",
             "folds": [
               {
-                "returnPct": 0.0006055529113727971,
-                "drawdown": 0.00941942693847607,
+                "returnPct": 0.0006403820000708947,
+                "drawdown": 0.009407092971645542,
                 "closedTrades": 6,
                 "winRate": 0.6666666666666666,
-                "netPnl": 6.055529113729496,
-                "grossFees": 71.0522447776649,
-                "rebatesCredited": 17.763061194416224,
-                "expectancy": 1.0092548522882494
+                "netPnl": 6.40382000071007,
+                "grossFees": 71.05377132370717,
+                "rebatesCredited": 17.76344283092679,
+                "expectancy": 1.0673033334516784
               },
               {
-                "returnPct": -0.03822708185833398,
-                "drawdown": 0.04902117684189688,
-                "closedTrades": 13,
-                "winRate": 0.3076923076923077,
-                "netPnl": -382.27081858333804,
-                "grossFees": 166.53279547846293,
-                "rebatesCredited": 41.63319886961573,
-                "expectancy": -29.405447583333697
+                "returnPct": -0.04044023326199858,
+                "drawdown": 0.048679119603763664,
+                "closedTrades": 14,
+                "winRate": 0.2857142857142857,
+                "netPnl": -404.4023326199836,
+                "grossFees": 180.92299454286888,
+                "rebatesCredited": 45.23074863571722,
+                "expectancy": -28.885880901427402
               }
             ],
-            "score": -0.08724825870023087,
+            "score": -0.08911935286576225,
             "eligible": true
           },
           {
             "id": "wider-stop",
             "folds": [
               {
-                "returnPct": 0.0006055529113727971,
-                "drawdown": 0.00941942693847607,
+                "returnPct": 0.0006403820000708947,
+                "drawdown": 0.009407092971645542,
                 "closedTrades": 6,
                 "winRate": 0.6666666666666666,
-                "netPnl": 6.055529113729496,
-                "grossFees": 71.0522447776649,
-                "rebatesCredited": 17.763061194416224,
-                "expectancy": 1.0092548522882494
+                "netPnl": 6.40382000071007,
+                "grossFees": 71.05377132370717,
+                "rebatesCredited": 17.76344283092679,
+                "expectancy": 1.0673033334516784
               },
               {
-                "returnPct": -0.03822708185833398,
-                "drawdown": 0.04902117684189688,
-                "closedTrades": 13,
-                "winRate": 0.3076923076923077,
-                "netPnl": -382.27081858333804,
-                "grossFees": 166.53279547846293,
-                "rebatesCredited": 41.63319886961573,
-                "expectancy": -29.405447583333697
+                "returnPct": -0.04044023326199858,
+                "drawdown": 0.048679119603763664,
+                "closedTrades": 14,
+                "winRate": 0.2857142857142857,
+                "netPnl": -404.4023326199836,
+                "grossFees": 180.92299454286888,
+                "rebatesCredited": 45.23074863571722,
+                "expectancy": -28.885880901427402
               }
             ],
-            "score": -0.08724825870023087,
+            "score": -0.08911935286576225,
             "eligible": true
           },
           {
             "id": "longer-hold",
             "folds": [
               {
-                "returnPct": -0.007834708927084648,
-                "drawdown": 0.012058035306125326,
+                "returnPct": -0.008108063105638757,
+                "drawdown": 0.012357794521391786,
                 "closedTrades": 13,
                 "winRate": 0.38461538461538464,
-                "netPnl": -78.34708927084519,
-                "grossFees": 148.76197553272485,
-                "rebatesCredited": 37.19049388318121,
-                "expectancy": -6.026699174680399
+                "netPnl": -81.08063105638699,
+                "grossFees": 148.7427863489308,
+                "rebatesCredited": 37.1856965872327,
+                "expectancy": -6.236971619722076
               },
               {
-                "returnPct": -0.04687177950868718,
-                "drawdown": 0.048879233366302226,
-                "closedTrades": 27,
-                "winRate": 0.2222222222222222,
-                "netPnl": -468.7177950868665,
-                "grossFees": 308.14165625698985,
-                "rebatesCredited": 77.03541406424746,
-                "expectancy": -17.35991833655061
+                "returnPct": -0.049264465518424186,
+                "drawdown": 0.050756702349668475,
+                "closedTrades": 28,
+                "winRate": 0.21428571428571427,
+                "netPnl": -492.6446551842445,
+                "grossFees": 322.39408692289743,
+                "rebatesCredited": 80.59852173072436,
+                "expectancy": -17.594451970865876
               }
             ],
-            "score": -0.09575101287498941,
+            "score": -0.10002116786809266,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold",
             "folds": [
               {
-                "returnPct": -0.017115144261458954,
-                "drawdown": 0.020380200531348508,
+                "returnPct": -0.013696652526230719,
+                "drawdown": 0.016964397019719593,
                 "closedTrades": 10,
                 "winRate": 0.3,
-                "netPnl": -171.1514426145905,
-                "grossFees": 129.52046101238153,
-                "rebatesCredited": 32.38011525309538,
-                "expectancy": -17.11514426145905
+                "netPnl": -136.96652526230946,
+                "grossFees": 129.7457052715427,
+                "rebatesCredited": 32.436426317885676,
+                "expectancy": -13.696652526230945
               },
               {
-                "returnPct": -0.0625745501261492,
-                "drawdown": 0.0625745501261492,
-                "closedTrades": 16,
-                "winRate": 0.125,
-                "netPnl": -625.74550126149,
-                "grossFees": 212.5554980926321,
-                "rebatesCredited": 53.13887452315802,
-                "expectancy": -39.10909382884312
+                "returnPct": -0.07504850191597107,
+                "drawdown": 0.07505641692040739,
+                "closedTrades": 18,
+                "winRate": 0.1111111111111111,
+                "netPnl": -750.4850191597048,
+                "grossFees": 239.9820909108685,
+                "rebatesCredited": 59.99552272771712,
+                "expectancy": -41.69361217553916
               }
             ],
-            "score": -0.1251491002522984,
+            "score": -0.15010491883637844,
             "eligible": true
           },
           {
@@ -350937,14 +350937,14 @@
             "id": "rsi-reversion",
             "folds": [
               {
-                "returnPct": 0.008314763883858904,
-                "drawdown": 0.0026270160327582187,
-                "closedTrades": 3,
-                "winRate": 0.6666666666666666,
-                "netPnl": 83.14763883859058,
-                "grossFees": 33.93469909880301,
-                "rebatesCredited": 8.483674774700752,
-                "expectancy": 27.715879612863528
+                "returnPct": 0.010057455647531424,
+                "drawdown": 0.002291876195905206,
+                "closedTrades": 2,
+                "winRate": 1,
+                "netPnl": 100.57455647531258,
+                "grossFees": 22.618681248815996,
+                "rebatesCredited": 5.654670312203999,
+                "expectancy": 50.28727823765629
               },
               {
                 "returnPct": 0,
@@ -350991,14 +350991,14 @@
             "id": "donchian-breakout",
             "folds": [
               {
-                "returnPct": -0.006359597721703904,
-                "drawdown": 0.010045965999021734,
+                "returnPct": -0.006327674481873873,
+                "drawdown": 0.010009143308553535,
                 "closedTrades": 1,
                 "winRate": 0,
-                "netPnl": -63.59597721703805,
-                "grossFees": 14.797641357614886,
-                "rebatesCredited": 3.6994103394037214,
-                "expectancy": -63.59597721703805
+                "netPnl": -63.276744818738905,
+                "grossFees": 14.79860121448775,
+                "rebatesCredited": 3.6996503036219375,
+                "expectancy": -63.276744818738905
               },
               {
                 "returnPct": 0,
@@ -351011,21 +351011,21 @@
                 "expectancy": null
               }
             ],
-            "score": -0.016405563720725637,
+            "score": -0.016336817790427408,
             "eligible": false
           },
           {
             "id": "ema-trend-pullback",
             "folds": [
               {
-                "returnPct": -0.006359597721703904,
-                "drawdown": 0.010045965999021734,
+                "returnPct": -0.006327674481873873,
+                "drawdown": 0.010009143308553535,
                 "closedTrades": 1,
                 "winRate": 0,
-                "netPnl": -63.59597721703805,
-                "grossFees": 14.797641357614886,
-                "rebatesCredited": 3.6994103394037214,
-                "expectancy": -63.59597721703805
+                "netPnl": -63.276744818738905,
+                "grossFees": 14.79860121448775,
+                "rebatesCredited": 3.6996503036219375,
+                "expectancy": -63.276744818738905
               },
               {
                 "returnPct": 0,
@@ -351038,73 +351038,73 @@
                 "expectancy": null
               }
             ],
-            "score": -0.016405563720725637,
+            "score": -0.016336817790427408,
             "eligible": false
           },
           {
             "id": "pattern-confirmation",
             "folds": [
               {
-                "returnPct": -0.0013488494287377762,
-                "drawdown": 0.0041024019995122415,
+                "returnPct": -0.0013526246283130604,
+                "drawdown": 0.0041091046973976055,
                 "closedTrades": 2,
                 "winRate": 0.5,
-                "netPnl": -13.488494287377083,
-                "grossFees": 22.447436460162436,
-                "rebatesCredited": 5.611859115040609,
-                "expectancy": -6.744247143688542
+                "netPnl": -13.526246283131766,
+                "grossFees": 22.447337282716468,
+                "rebatesCredited": 5.611834320679117,
+                "expectancy": -6.763123141565883
               },
               {
-                "returnPct": -0.03606857522799582,
-                "drawdown": 0.03776828280464615,
-                "closedTrades": 5,
+                "returnPct": -0.0388985100818345,
+                "drawdown": 0.038937925262800245,
+                "closedTrades": 6,
                 "winRate": 0,
-                "netPnl": -360.6857522799561,
-                "grossFees": 65.42291588221147,
-                "rebatesCredited": 16.355728970552867,
-                "expectancy": -72.13715045599122
+                "netPnl": -388.98510081834365,
+                "grossFees": 79.78704405696881,
+                "rebatesCredited": 19.946761014242202,
+                "expectancy": -64.83085013639061
               }
             ],
-            "score": -0.07383685803264198,
+            "score": -0.07783643534463475,
             "eligible": false
           }
         ],
         "finalTest": {
           "candidate": {
-            "returnPct": -0.01174000953005998,
-            "drawdown": 0.01397038075019511,
+            "returnPct": -0.011687434879415924,
+            "drawdown": 0.013917924753537802,
             "closedTrades": 3,
             "winRate": 0,
-            "netPnl": -117.40009530059997,
-            "grossFees": 36.9728630406273,
-            "rebatesCredited": 9.243215760156826,
-            "expectancy": -39.13336510019999
+            "netPnl": -116.87434879415885,
+            "grossFees": 36.97503475970901,
+            "rebatesCredited": 9.243758689927253,
+            "expectancy": -38.958116264719614
           },
           "baseline": {
-            "returnPct": -0.03252544487544401,
-            "drawdown": 0.038277230649720516,
-            "closedTrades": 8,
-            "winRate": 0.125,
-            "netPnl": -325.2544487544371,
-            "grossFees": 105.3963329281383,
-            "rebatesCredited": 26.349083232034577,
-            "expectancy": -40.656806094304635
+            "returnPct": -0.02562197035151439,
+            "drawdown": 0.03169303902768952,
+            "closedTrades": 7,
+            "winRate": 0.14285714285714285,
+            "netPnl": -256.21970351514045,
+            "grossFees": 91.23798210913574,
+            "rebatesCredited": 22.809495527283936,
+            "expectancy": -36.60281478787721
           }
         },
         "stress": {
-          "returnPct": -0.013147666382253191,
-          "drawdown": 0.014975168286350876,
+          "returnPct": -0.013095226189595268,
+          "drawdown": 0.014922825205032362,
           "closedTrades": 3,
           "winRate": 0,
-          "netPnl": -131.47666382252953,
-          "grossFees": 36.94466219631063,
+          "netPnl": -130.95226189595226,
+          "grossFees": 36.94683032842821,
           "rebatesCredited": 0,
-          "expectancy": -43.825554607509844
+          "expectancy": -43.65075396531742
         },
         "passed": false,
-        "selectionEnd": 1795190400,
+        "selectionEnd": 1795197600,
         "historyStart": 1792530000,
-        "registeredAt": "2026-11-30T23:27:36.309Z",
+        "registeredAt": "2026-12-01T02:06:59.342Z",
         "reason": "No approach beat the current rules on the unseen newest 25%; current rules kept and every losing experiment recorded."
       },
       "ETH-USD": {
@@ -351120,216 +351120,216 @@
             "id": "longer-hold",
             "folds": [
               {
-                "returnPct": -0.006935173436226796,
-                "drawdown": 0.010998396787133794,
-                "closedTrades": 12,
-                "winRate": 0.25,
-                "netPnl": -69.35173436227015,
-                "grossFees": 134.478179468564,
-                "rebatesCredited": 33.619544867141,
-                "expectancy": -5.779311196855846
+                "returnPct": -0.0033509443933708097,
+                "drawdown": 0.0110050538951022,
+                "closedTrades": 11,
+                "winRate": 0.2727272727272727,
+                "netPnl": -33.509443933713385,
+                "grossFees": 123.74857675079953,
+                "rebatesCredited": 30.937144187699882,
+                "expectancy": -3.046313084883035
               },
               {
-                "returnPct": -0.030471309295123684,
-                "drawdown": 0.030471309295123684,
+                "returnPct": -0.027539391132974926,
+                "drawdown": 0.027539391132974926,
                 "closedTrades": 9,
-                "winRate": 0.1111111111111111,
-                "netPnl": -304.7130929512388,
-                "grossFees": 117.34902802681289,
-                "rebatesCredited": 29.337257006703222,
-                "expectancy": -33.857010327915425
+                "winRate": 0.2222222222222222,
+                "netPnl": -275.3939113297508,
+                "grossFees": 117.45411834003178,
+                "rebatesCredited": 29.363529585007946,
+                "expectancy": -30.59932348108342
               }
             ],
-            "score": -0.06094261859024737,
+            "score": -0.05507878226594985,
             "eligible": true
           },
           {
             "id": "wider-stop",
             "folds": [
               {
-                "returnPct": -0.01157242523057248,
-                "drawdown": 0.01568356565833786,
-                "closedTrades": 6,
-                "winRate": 0.16666666666666666,
-                "netPnl": -115.72425230572462,
-                "grossFees": 81.55538302569373,
-                "rebatesCredited": 20.388845756423432,
-                "expectancy": -19.287375384287436
+                "returnPct": -0.006489061672127537,
+                "drawdown": 0.015664054962434837,
+                "closedTrades": 5,
+                "winRate": 0.2,
+                "netPnl": -64.89061672127283,
+                "grossFees": 67.06268725998754,
+                "rebatesCredited": 16.765671814996885,
+                "expectancy": -12.978123344254566
               },
               {
-                "returnPct": -0.031389800904954974,
-                "drawdown": 0.03344290267964298,
+                "returnPct": -0.0313212624574131,
+                "drawdown": 0.0333553711991206,
                 "closedTrades": 7,
                 "winRate": 0,
-                "netPnl": -313.89800904954905,
-                "grossFees": 98.72476980940684,
-                "rebatesCredited": 24.68119245235171,
-                "expectancy": -44.84257272136415
+                "netPnl": -313.2126245741324,
+                "grossFees": 98.7290182188215,
+                "rebatesCredited": 24.682254554705374,
+                "expectancy": -44.74466065344749
               }
             ],
-            "score": -0.06483270358459794,
+            "score": -0.0646766336565337,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold",
             "folds": [
               {
-                "returnPct": -0.012851212857647079,
-                "drawdown": 0.013603533060612443,
-                "closedTrades": 6,
-                "winRate": 0.16666666666666666,
-                "netPnl": -128.51212857647417,
-                "grossFees": 81.48310531506205,
-                "rebatesCredited": 20.370776328765512,
-                "expectancy": -21.418688096079027
+                "returnPct": -0.007774550157362318,
+                "drawdown": 0.013571606871167154,
+                "closedTrades": 5,
+                "winRate": 0.2,
+                "netPnl": -77.74550157362407,
+                "grossFees": 66.99003161684115,
+                "rebatesCredited": 16.747507904210288,
+                "expectancy": -15.549100314724814
               },
               {
-                "returnPct": -0.03632877895342117,
-                "drawdown": 0.038371411888729015,
+                "returnPct": -0.03597326479493349,
+                "drawdown": 0.03799760489172859,
                 "closedTrades": 6,
                 "winRate": 0,
-                "netPnl": -363.287789534214,
-                "grossFees": 83.66293298656807,
-                "rebatesCredited": 20.915733246642016,
-                "expectancy": -60.547964922369005
+                "netPnl": -359.73264794933664,
+                "grossFees": 83.68777538343777,
+                "rebatesCredited": 20.921943845859442,
+                "expectancy": -59.95544132488944
               }
             ],
-            "score": -0.07470019084215018,
+            "score": -0.07397086968666208,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold+regime-block",
             "folds": [
               {
-                "returnPct": -0.012851212857647079,
-                "drawdown": 0.013603533060612443,
-                "closedTrades": 6,
-                "winRate": 0.16666666666666666,
-                "netPnl": -128.51212857647417,
-                "grossFees": 81.48310531506205,
-                "rebatesCredited": 20.370776328765512,
-                "expectancy": -21.418688096079027
+                "returnPct": -0.007774550157362318,
+                "drawdown": 0.013571606871167154,
+                "closedTrades": 5,
+                "winRate": 0.2,
+                "netPnl": -77.74550157362407,
+                "grossFees": 66.99003161684115,
+                "rebatesCredited": 16.747507904210288,
+                "expectancy": -15.549100314724814
               },
               {
-                "returnPct": -0.03632877895342117,
-                "drawdown": 0.038371411888729015,
+                "returnPct": -0.03597326479493349,
+                "drawdown": 0.03799760489172859,
                 "closedTrades": 6,
                 "winRate": 0,
-                "netPnl": -363.287789534214,
-                "grossFees": 83.66293298656807,
-                "rebatesCredited": 20.915733246642016,
-                "expectancy": -60.547964922369005
+                "netPnl": -359.73264794933664,
+                "grossFees": 83.68777538343777,
+                "rebatesCredited": 20.921943845859442,
+                "expectancy": -59.95544132488944
               }
             ],
-            "score": -0.07470019084215018,
+            "score": -0.07397086968666208,
             "eligible": true
           },
           {
             "id": "current",
             "folds": [
               {
-                "returnPct": -0.012851212857647079,
-                "drawdown": 0.013603533060612443,
-                "closedTrades": 6,
-                "winRate": 0.16666666666666666,
-                "netPnl": -128.51212857647417,
-                "grossFees": 81.48310531506205,
-                "rebatesCredited": 20.370776328765512,
-                "expectancy": -21.418688096079027
+                "returnPct": -0.007774550157362318,
+                "drawdown": 0.013571606871167154,
+                "closedTrades": 5,
+                "winRate": 0.2,
+                "netPnl": -77.74550157362407,
+                "grossFees": 66.99003161684115,
+                "rebatesCredited": 16.747507904210288,
+                "expectancy": -15.549100314724814
               },
               {
-                "returnPct": -0.03632877895342117,
-                "drawdown": 0.038371411888729015,
+                "returnPct": -0.03597326479493349,
+                "drawdown": 0.03799760489172859,
                 "closedTrades": 6,
                 "winRate": 0,
-                "netPnl": -363.287789534214,
-                "grossFees": 83.66293298656807,
-                "rebatesCredited": 20.915733246642016,
-                "expectancy": -60.547964922369005
+                "netPnl": -359.73264794933664,
+                "grossFees": 83.68777538343777,
+                "rebatesCredited": 20.921943845859442,
+                "expectancy": -59.95544132488944
               }
             ],
-            "score": -0.07470019084215018,
+            "score": -0.07397086968666208,
             "eligible": true
           },
           {
             "id": "higher-reward",
             "folds": [
               {
-                "returnPct": -0.00951941905675103,
-                "drawdown": 0.013603533060612577,
-                "closedTrades": 6,
-                "winRate": 0.16666666666666666,
-                "netPnl": -95.19419056751224,
-                "grossFees": 81.67088914151267,
-                "rebatesCredited": 20.41772228537817,
-                "expectancy": -15.865698427918707
+                "returnPct": -0.004429769782721997,
+                "drawdown": 0.01357160687116719,
+                "closedTrades": 5,
+                "winRate": 0.2,
+                "netPnl": -44.297697827219515,
+                "grossFees": 67.17854738869106,
+                "rebatesCredited": 16.794636847172765,
+                "expectancy": -8.859539565443903
               },
               {
-                "returnPct": -0.03632877895342117,
-                "drawdown": 0.038371411888729015,
+                "returnPct": -0.03597326479493349,
+                "drawdown": 0.03799760489172859,
                 "closedTrades": 6,
                 "winRate": 0,
-                "netPnl": -363.287789534214,
-                "grossFees": 83.66293298656807,
-                "rebatesCredited": 20.915733246642016,
-                "expectancy": -60.547964922369005
+                "netPnl": -359.73264794933664,
+                "grossFees": 83.68777538343777,
+                "rebatesCredited": 20.921943845859442,
+                "expectancy": -59.95544132488944
               }
             ],
-            "score": -0.07470019084215018,
+            "score": -0.07397086968666208,
             "eligible": true
           },
           {
             "id": "pattern-confirmation",
             "folds": [
               {
-                "returnPct": -0.012851212857647079,
-                "drawdown": 0.013603533060612443,
-                "closedTrades": 6,
-                "winRate": 0.16666666666666666,
-                "netPnl": -128.51212857647417,
-                "grossFees": 81.48310531506205,
-                "rebatesCredited": 20.370776328765512,
-                "expectancy": -21.418688096079027
+                "returnPct": -0.007774550157362318,
+                "drawdown": 0.013571606871167154,
+                "closedTrades": 5,
+                "winRate": 0.2,
+                "netPnl": -77.74550157362407,
+                "grossFees": 66.99003161684115,
+                "rebatesCredited": 16.747507904210288,
+                "expectancy": -15.549100314724814
               },
               {
-                "returnPct": -0.03632877895342117,
-                "drawdown": 0.038371411888729015,
+                "returnPct": -0.03597326479493349,
+                "drawdown": 0.03799760489172859,
                 "closedTrades": 6,
                 "winRate": 0,
-                "netPnl": -363.287789534214,
-                "grossFees": 83.66293298656807,
-                "rebatesCredited": 20.915733246642016,
-                "expectancy": -60.547964922369005
+                "netPnl": -359.73264794933664,
+                "grossFees": 83.68777538343777,
+                "rebatesCredited": 20.921943845859442,
+                "expectancy": -59.95544132488944
               }
             ],
-            "score": -0.07470019084215018,
+            "score": -0.07397086968666208,
             "eligible": true
           },
           {
             "id": "regime-block",
             "folds": [
               {
-                "returnPct": -0.012851212857647079,
-                "drawdown": 0.013603533060612443,
-                "closedTrades": 6,
-                "winRate": 0.16666666666666666,
-                "netPnl": -128.51212857647417,
-                "grossFees": 81.48310531506205,
-                "rebatesCredited": 20.370776328765512,
-                "expectancy": -21.418688096079027
+                "returnPct": -0.007774550157362318,
+                "drawdown": 0.013571606871167154,
+                "closedTrades": 5,
+                "winRate": 0.2,
+                "netPnl": -77.74550157362407,
+                "grossFees": 66.99003161684115,
+                "rebatesCredited": 16.747507904210288,
+                "expectancy": -15.549100314724814
               },
               {
-                "returnPct": -0.03632877895342117,
-                "drawdown": 0.038371411888729015,
+                "returnPct": -0.03597326479493349,
+                "drawdown": 0.03799760489172859,
                 "closedTrades": 6,
                 "winRate": 0,
-                "netPnl": -363.287789534214,
-                "grossFees": 83.66293298656807,
-                "rebatesCredited": 20.915733246642016,
-                "expectancy": -60.547964922369005
+                "netPnl": -359.73264794933664,
+                "grossFees": 83.68777538343777,
+                "rebatesCredited": 20.921943845859442,
+                "expectancy": -59.95544132488944
               }
             ],
-            "score": -0.07470019084215018,
+            "score": -0.07397086968666208,
             "eligible": true
           },
           {
@@ -351444,41 +351444,41 @@
             "id": "donchian-breakout",
             "folds": [
               {
-                "returnPct": 0.006824873522441158,
-                "drawdown": 0.0062470389615438765,
-                "closedTrades": 2,
-                "winRate": 0.5,
-                "netPnl": 68.24873522441231,
-                "grossFees": 26.198247736133002,
-                "rebatesCredited": 6.5495619340332505,
-                "expectancy": 34.12436761220616
+                "returnPct": 0.011498424130545026,
+                "drawdown": 0.0016111073596614006,
+                "closedTrades": 1,
+                "winRate": 1,
+                "netPnl": 114.98424130545045,
+                "grossFees": 11.401654170058016,
+                "rebatesCredited": 2.850413542514504,
+                "expectancy": 114.98424130545045
               },
               {
-                "returnPct": -0.0063953383504936935,
-                "drawdown": 0.0063953383504936935,
+                "returnPct": -0.006356049277768034,
+                "drawdown": 0.006356049277768034,
                 "closedTrades": 1,
                 "winRate": 0,
-                "netPnl": -63.95338350493669,
-                "grossFees": 14.796566720818397,
-                "rebatesCredited": 3.6991416802045993,
-                "expectancy": -63.95338350493669
+                "netPnl": -63.560492777679585,
+                "grossFees": 14.797748050993063,
+                "rebatesCredited": 3.6994370127482656,
+                "expectancy": -63.560492777679585
               }
             ],
-            "score": -0.012790676700987387,
+            "score": -0.012712098555536068,
             "eligible": false
           },
           {
             "id": "ema-trend-pullback",
             "folds": [
               {
-                "returnPct": -0.012895792722754595,
-                "drawdown": 0.013569278938740733,
-                "closedTrades": 2,
+                "returnPct": -0.007620186945848218,
+                "drawdown": 0.012965555675309317,
+                "closedTrades": 1,
                 "winRate": 0,
-                "netPnl": -128.9579272275476,
-                "grossFees": 29.51078413228877,
-                "rebatesCredited": 7.377696033072192,
-                "expectancy": -64.4789636137738
+                "netPnl": -76.20186945848269,
+                "grossFees": 14.7597383992342,
+                "rebatesCredited": 3.68993459980855,
+                "expectancy": -76.20186945848269
               },
               {
                 "returnPct": 0,
@@ -351491,46 +351491,46 @@
                 "expectancy": null
               }
             ],
-            "score": -0.02646507166149533,
+            "score": -0.020585742621157536,
             "eligible": false
           }
         ],
         "finalTest": {
           "candidate": {
-            "returnPct": -0.022532302458360572,
-            "drawdown": 0.022533652082733006,
+            "returnPct": -0.024377138066965745,
+            "drawdown": 0.02437848514410812,
             "closedTrades": 14,
-            "winRate": 0.21428571428571427,
-            "netPnl": -225.32302458360292,
-            "grossFees": 158.5646289293531,
-            "rebatesCredited": 39.64115723233827,
-            "expectancy": -16.09450175597164
+            "winRate": 0.14285714285714285,
+            "netPnl": -243.7713806696596,
+            "grossFees": 162.1674246802463,
+            "rebatesCredited": 40.54185617006158,
+            "expectancy": -17.412241476404258
           },
           "baseline": {
-            "returnPct": 0.006606287577345938,
-            "drawdown": 0.012890815081590309,
-            "closedTrades": 5,
-            "winRate": 0.6,
-            "netPnl": 66.06287577346085,
-            "grossFees": 60.44898064482467,
-            "rebatesCredited": 15.112245161206168,
-            "expectancy": 13.21257515469217
+            "returnPct": 0.005018837516243911,
+            "drawdown": 0.012826737013006535,
+            "closedTrades": 6,
+            "winRate": 0.5,
+            "netPnl": 50.188375162439094,
+            "grossFees": 75.49139173243582,
+            "rebatesCredited": 18.872847933108954,
+            "expectancy": 8.36472919373985
           }
         },
         "stress": {
-          "returnPct": -0.028262925120520595,
-          "drawdown": 0.028262925120520595,
+          "returnPct": -0.03030746632521841,
+          "drawdown": 0.03030746632521841,
           "closedTrades": 14,
-          "winRate": 0.14285714285714285,
-          "netPnl": -282.6292512052043,
-          "grossFees": 158.09924175473998,
+          "winRate": 0.07142857142857142,
+          "netPnl": -303.0746632521884,
+          "grossFees": 161.67699255006556,
           "rebatesCredited": 0,
-          "expectancy": -20.187803657514593
+          "expectancy": -21.648190232299168
         },
         "passed": false,
-        "selectionEnd": 1795190400,
+        "selectionEnd": 1795197600,
         "historyStart": 1792530000,
-        "registeredAt": "2026-11-30T23:27:36.309Z",
+        "registeredAt": "2026-12-01T02:06:59.342Z",
         "reason": "No approach beat the current rules on the unseen newest 25%; current rules kept and every losing experiment recorded."
       },
       "SOL-USD": {
@@ -351546,162 +351546,162 @@
             "id": "regime-block",
             "folds": [
               {
-                "returnPct": -0.012149216417604657,
-                "drawdown": 0.013067170407941364,
+                "returnPct": -0.015327790005511816,
+                "drawdown": 0.016242790326775124,
                 "closedTrades": 8,
                 "winRate": 0.375,
-                "netPnl": -121.49216417604327,
-                "grossFees": 100.15849586372528,
-                "rebatesCredited": 25.03962396593132,
-                "expectancy": -15.18652052200541
+                "netPnl": -153.27790005511466,
+                "grossFees": 100.0629236185364,
+                "rebatesCredited": 25.0157309046341,
+                "expectancy": -19.159737506889332
               },
               {
-                "returnPct": -0.015240956218673819,
-                "drawdown": 0.02823130513016313,
+                "returnPct": -0.013828340720889901,
+                "drawdown": 0.02766441252237261,
                 "closedTrades": 8,
                 "winRate": 0.5,
-                "netPnl": -152.4095621867366,
-                "grossFees": 102.74927285482741,
-                "rebatesCredited": 25.687318213706853,
-                "expectancy": -19.051195273342074
+                "netPnl": -138.28340720890048,
+                "grossFees": 102.91652791566455,
+                "rebatesCredited": 25.729131978916136,
+                "expectancy": -17.28542590111256
               }
             ],
-            "score": -0.043472261348836944,
-            "eligible": true
-          },
-          {
-            "id": "current",
-            "folds": [
-              {
-                "returnPct": -0.008916460624829233,
-                "drawdown": 0.010763332738106096,
-                "closedTrades": 8,
-                "winRate": 0.5,
-                "netPnl": -89.16460624829088,
-                "grossFees": 100.25553924171268,
-                "rebatesCredited": 25.06388481042817,
-                "expectancy": -11.14557578103636
-              },
-              {
-                "returnPct": -0.03387373485048283,
-                "drawdown": 0.053935468374789707,
-                "closedTrades": 16,
-                "winRate": 0.4375,
-                "netPnl": -338.73734850483015,
-                "grossFees": 206.79624257227945,
-                "rebatesCredited": 51.69906064306986,
-                "expectancy": -21.171084281551884
-              }
-            ],
-            "score": -0.08780920322527254,
-            "eligible": true
-          },
-          {
-            "id": "wider-stop",
-            "folds": [
-              {
-                "returnPct": -0.008916460624829233,
-                "drawdown": 0.010763332738106096,
-                "closedTrades": 8,
-                "winRate": 0.5,
-                "netPnl": -89.16460624829088,
-                "grossFees": 100.25553924171268,
-                "rebatesCredited": 25.06388481042817,
-                "expectancy": -11.14557578103636
-              },
-              {
-                "returnPct": -0.03387373485048283,
-                "drawdown": 0.053935468374789707,
-                "closedTrades": 16,
-                "winRate": 0.4375,
-                "netPnl": -338.73734850483015,
-                "grossFees": 206.79624257227945,
-                "rebatesCredited": 51.69906064306986,
-                "expectancy": -21.171084281551884
-              }
-            ],
-            "score": -0.08780920322527254,
+            "score": -0.041492753243262515,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold+regime-block",
             "folds": [
               {
-                "returnPct": -0.0131696639436208,
-                "drawdown": 0.02122894489568629,
+                "returnPct": -0.015835747448168878,
+                "drawdown": 0.023873254935009646,
                 "closedTrades": 8,
                 "winRate": 0.25,
-                "netPnl": -131.69663943620702,
-                "grossFees": 104.17623404078458,
-                "rebatesCredited": 26.044058510196145,
-                "expectancy": -16.462079929525878
+                "netPnl": -158.3574744816877,
+                "grossFees": 104.09607116918704,
+                "rebatesCredited": 26.02401779229676,
+                "expectancy": -19.79468431021096
               },
               {
-                "returnPct": -0.04941288353828131,
-                "drawdown": 0.05029777622123892,
+                "returnPct": -0.04353020919486317,
+                "drawdown": 0.04436408297343855,
                 "closedTrades": 7,
                 "winRate": 0,
-                "netPnl": -494.1288353828139,
-                "grossFees": 94.05325411421508,
-                "rebatesCredited": 23.51331352855377,
-                "expectancy": -70.58983362611627
+                "netPnl": -435.3020919486339,
+                "grossFees": 94.23304033691358,
+                "rebatesCredited": 23.558260084228394,
+                "expectancy": -62.18601313551913
               }
             ],
-            "score": -0.09971065975952023,
+            "score": -0.08789429216830172,
+            "eligible": true
+          },
+          {
+            "id": "current",
+            "folds": [
+              {
+                "returnPct": -0.012112149449374192,
+                "drawdown": 0.013030137883952846,
+                "closedTrades": 8,
+                "winRate": 0.5,
+                "netPnl": -121.12149449373982,
+                "grossFees": 100.15945238154094,
+                "rebatesCredited": 25.039863095385236,
+                "expectancy": -15.140186811717477
+              },
+              {
+                "returnPct": -0.034416774937410445,
+                "drawdown": 0.05538315065660622,
+                "closedTrades": 18,
+                "winRate": 0.4444444444444444,
+                "netPnl": -344.16774937410804,
+                "grossFees": 236.20448837895177,
+                "rebatesCredited": 59.05112209473794,
+                "expectancy": -19.12043052078378
+              }
+            ],
+            "score": -0.08979992559401667,
+            "eligible": true
+          },
+          {
+            "id": "wider-stop",
+            "folds": [
+              {
+                "returnPct": -0.012112149449374192,
+                "drawdown": 0.013030137883952846,
+                "closedTrades": 8,
+                "winRate": 0.5,
+                "netPnl": -121.12149449373982,
+                "grossFees": 100.15945238154094,
+                "rebatesCredited": 25.039863095385236,
+                "expectancy": -15.140186811717477
+              },
+              {
+                "returnPct": -0.034416774937410445,
+                "drawdown": 0.05538315065660622,
+                "closedTrades": 18,
+                "winRate": 0.4444444444444444,
+                "netPnl": -344.16774937410804,
+                "grossFees": 236.20448837895177,
+                "rebatesCredited": 59.05112209473794,
+                "expectancy": -19.12043052078378
+              }
+            ],
+            "score": -0.08979992559401667,
             "eligible": true
           },
           {
             "id": "longer-hold",
             "folds": [
               {
-                "returnPct": -0.014859404404206725,
-                "drawdown": 0.016711490036813485,
+                "returnPct": -0.018033146716260853,
+                "drawdown": 0.018033146716260853,
                 "closedTrades": 18,
                 "winRate": 0.3333333333333333,
-                "netPnl": -148.5940440420664,
-                "grossFees": 210.6033931413838,
-                "rebatesCredited": 52.65084828534595,
-                "expectancy": -8.255224669003688
+                "netPnl": -180.33146716260717,
+                "grossFees": 210.50796616131703,
+                "rebatesCredited": 52.62699154032926,
+                "expectancy": -10.018414842367065
               },
               {
-                "returnPct": -0.04649752554699662,
-                "drawdown": 0.06132508919932479,
-                "closedTrades": 33,
-                "winRate": 0.3333333333333333,
-                "netPnl": -464.97525546996405,
-                "grossFees": 376.0864841220693,
-                "rebatesCredited": 94.02162103051732,
-                "expectancy": -14.090159256665578
+                "returnPct": -0.0424404247034523,
+                "drawdown": 0.060218662171010615,
+                "closedTrades": 34,
+                "winRate": 0.35294117647058826,
+                "netPnl": -424.40424703452004,
+                "grossFees": 396.27318049779205,
+                "rebatesCredited": 99.06829512444801,
+                "expectancy": -12.482477853956471
               }
             ],
-            "score": -0.1078226147463214,
+            "score": -0.10265908687446292,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold",
             "folds": [
               {
-                "returnPct": -0.033931286476527746,
-                "drawdown": 0.033931286476527746,
+                "returnPct": -0.03654127906317408,
+                "drawdown": 0.03654127906317408,
                 "closedTrades": 13,
                 "winRate": 0.23076923076923078,
-                "netPnl": -339.3128647652762,
-                "grossFees": 168.12762030334443,
-                "rebatesCredited": 42.03190507583611,
-                "expectancy": -26.100989597328937
+                "netPnl": -365.41279063174,
+                "grossFees": 168.04914395395892,
+                "rebatesCredited": 42.01228598848973,
+                "expectancy": -28.108676202441536
               },
               {
-                "returnPct": -0.07546522760233602,
-                "drawdown": 0.07546522760233602,
-                "closedTrades": 17,
-                "winRate": 0.23529411764705882,
-                "netPnl": -754.6522760233604,
-                "grossFees": 224.80028288364247,
-                "rebatesCredited": 56.20007072091062,
-                "expectancy": -44.391310354315316
+                "returnPct": -0.07360839475114171,
+                "drawdown": 0.07622277001772022,
+                "closedTrades": 18,
+                "winRate": 0.2777777777777778,
+                "netPnl": -736.083947511419,
+                "grossFees": 238.68167200307465,
+                "rebatesCredited": 59.67041800076866,
+                "expectancy": -40.89355263952328
               }
             ],
-            "score": -0.15093045520467205,
+            "score": -0.14983116476886194,
             "eligible": true
           },
           {
@@ -351786,33 +351786,6 @@
             "eligible": false
           },
           {
-            "id": "ema-trend-pullback",
-            "folds": [
-              {
-                "returnPct": -0.009166305612276847,
-                "drawdown": 0.010723878135430647,
-                "closedTrades": 1,
-                "winRate": 0,
-                "netPnl": -91.66305612276767,
-                "grossFees": 14.713250240885056,
-                "rebatesCredited": 3.678312560221264,
-                "expectancy": -91.66305612276767
-              },
-              {
-                "returnPct": -0.010768802143533504,
-                "drawdown": 0.017069519374302407,
-                "closedTrades": 2,
-                "winRate": 0,
-                "netPnl": -107.68802143533458,
-                "grossFees": 25.89412080451319,
-                "rebatesCredited": 6.473530201128297,
-                "expectancy": -53.84401071766729
-              }
-            ],
-            "score": -0.027838321517835912,
-            "eligible": false
-          },
-          {
             "id": "regime-block+ml-filter",
             "folds": [
               {
@@ -351826,17 +351799,44 @@
                 "expectancy": -10.125205273767202
               },
               {
-                "returnPct": -0.014504751584480982,
-                "drawdown": 0.015342321522955832,
-                "closedTrades": 2,
+                "returnPct": -0.006656609090186248,
+                "drawdown": 0.007500849145271661,
+                "closedTrades": 1,
                 "winRate": 0,
-                "netPnl": -145.04751584480817,
-                "grossFees": 29.441820255565233,
-                "rebatesCredited": 7.360455063891308,
-                "expectancy": -72.52375792240409
+                "netPnl": -66.5660909018616,
+                "grossFees": 14.788710923082718,
+                "rebatesCredited": 3.6971777307706795,
+                "expectancy": -66.5660909018616
               }
             ],
-            "score": -0.029847073107436815,
+            "score": -0.0168384559023668,
+            "eligible": false
+          },
+          {
+            "id": "ema-trend-pullback",
+            "folds": [
+              {
+                "returnPct": -0.009166305612276847,
+                "drawdown": 0.010723878135430647,
+                "closedTrades": 1,
+                "winRate": 0,
+                "netPnl": -91.66305612276767,
+                "grossFees": 14.713250240885056,
+                "rebatesCredited": 3.678312560221264,
+                "expectancy": -91.66305612276767
+              },
+              {
+                "returnPct": -0.010695334072022524,
+                "drawdown": 0.01702983778755039,
+                "closedTrades": 2,
+                "winRate": 0,
+                "netPnl": -106.95334072022611,
+                "grossFees": 25.896325598580546,
+                "rebatesCredited": 6.4740813996451365,
+                "expectancy": -53.476670360113054
+              }
+            ],
+            "score": -0.027725171859572913,
             "eligible": false
           },
           {
@@ -351853,17 +351853,17 @@
                 "expectancy": -67.24189037060924
               },
               {
-                "returnPct": -0.01843561436234595,
-                "drawdown": 0.019349343496331658,
+                "returnPct": -0.018418974969617922,
+                "drawdown": 0.01927474133692888,
                 "closedTrades": 2,
                 "winRate": 0,
-                "netPnl": -184.35614362346115,
-                "grossFees": 29.310115662965686,
-                "rebatesCredited": 7.327528915741421,
-                "expectancy": -92.17807181173058
+                "netPnl": -184.18974969617977,
+                "grossFees": 29.309837531201087,
+                "rebatesCredited": 7.327459382800272,
+                "expectancy": -92.09487484808989
               }
             ],
-            "score": -0.03778495785867761,
+            "score": -0.037693716306546804,
             "eligible": false
           },
           {
@@ -351880,17 +351880,17 @@
                 "expectancy": 15.211475887044697
               },
               {
-                "returnPct": -0.011993016568359962,
-                "drawdown": 0.03027865994299179,
+                "returnPct": -0.011858946854286477,
+                "drawdown": 0.030147071538281556,
                 "closedTrades": 4,
                 "winRate": 0.25,
-                "netPnl": -119.93016568360102,
-                "grossFees": 55.091872005135436,
-                "rebatesCredited": 13.772968001283859,
-                "expectancy": -29.982541420900255
+                "netPnl": -118.58946854286489,
+                "grossFees": 55.099374033917506,
+                "rebatesCredited": 13.774843508479377,
+                "expectancy": -29.647367135716223
               }
             ],
-            "score": -0.042271676511351754,
+            "score": -0.04200601839256803,
             "eligible": false
           },
           {
@@ -351907,56 +351907,56 @@
                 "expectancy": 18.946677101268428
               },
               {
-                "returnPct": -0.011001361754034588,
-                "drawdown": 0.036778706115317805,
-                "closedTrades": 7,
-                "winRate": 0.42857142857142855,
-                "netPnl": -110.01361754034497,
-                "grossFees": 92.789034036546,
-                "rebatesCredited": 23.1972585091365,
-                "expectancy": -15.716231077192138
+                "returnPct": -0.013038005889392844,
+                "drawdown": 0.036712794507490695,
+                "closedTrades": 8,
+                "winRate": 0.375,
+                "netPnl": -130.38005889392963,
+                "grossFees": 107.55598262306023,
+                "rebatesCredited": 26.888995655765058,
+                "expectancy": -16.297507361741204
               }
             ],
-            "score": -0.04778006786935239,
+            "score": -0.04975080039688354,
             "eligible": false
           }
         ],
         "finalTest": {
           "candidate": {
-            "returnPct": -0.017473460325613997,
+            "returnPct": -0.017487251607753204,
             "drawdown": 0.031141340998308623,
             "closedTrades": 5,
             "winRate": 0.4,
-            "netPnl": -174.73460325614053,
-            "grossFees": 58.46550667299697,
-            "rebatesCredited": 14.616376668249243,
-            "expectancy": -34.946920651228105
+            "netPnl": -174.872516077531,
+            "grossFees": 58.465145441662905,
+            "rebatesCredited": 14.616286360415726,
+            "expectancy": -34.9745032155062
           },
           "baseline": {
-            "returnPct": -0.0031329745081588043,
-            "drawdown": 0.02740454078652562,
+            "returnPct": -0.006839699454679431,
+            "drawdown": 0.02740454078652569,
             "closedTrades": 8,
             "winRate": 0.5,
-            "netPnl": -31.32974508158774,
-            "grossFees": 96.28360193389665,
-            "rebatesCredited": 24.070900483474162,
-            "expectancy": -3.9162181351984673
+            "netPnl": -68.39699454679217,
+            "grossFees": 95.87070705057036,
+            "rebatesCredited": 23.96767676264259,
+            "expectancy": -8.549624318349021
           }
         },
         "stress": {
-          "returnPct": -0.019662807355430776,
+          "returnPct": -0.019676561473360745,
           "drawdown": 0.032812462211524146,
           "closedTrades": 5,
           "winRate": 0.4,
-          "netPnl": -196.62807355430786,
-          "grossFees": 58.398634840033615,
+          "netPnl": -196.76561473360806,
+          "grossFees": 58.39827438411677,
           "rebatesCredited": 0,
-          "expectancy": -39.32561471086157
+          "expectancy": -39.35312294672161
         },
         "passed": false,
-        "selectionEnd": 1795190400,
+        "selectionEnd": 1795197600,
         "historyStart": 1792530000,
-        "registeredAt": "2026-11-30T23:27:36.309Z",
+        "registeredAt": "2026-12-01T02:06:59.342Z",
         "reason": "No approach beat the current rules on the unseen newest 25%; current rules kept and every losing experiment recorded."
       },
       "XRP-USD": {
@@ -351970,14 +351970,14 @@
             "id": "current",
             "folds": [
               {
-                "returnPct": -0.015110740705855824,
-                "drawdown": 0.01618286442827593,
+                "returnPct": -0.014759186642185342,
+                "drawdown": 0.015960711704626734,
                 "closedTrades": 11,
                 "winRate": 0.2727272727272727,
-                "netPnl": -151.1074070585562,
-                "grossFees": 130.07700502809809,
-                "rebatesCredited": 32.51925125702452,
-                "expectancy": -13.73703700532329
+                "netPnl": -147.5918664218519,
+                "grossFees": 126.41875728661506,
+                "rebatesCredited": 31.604689321653765,
+                "expectancy": -13.417442401986536
               },
               {
                 "returnPct": -0.034234174303779216,
@@ -351997,14 +351997,14 @@
             "id": "higher-reward",
             "folds": [
               {
-                "returnPct": -0.015110740705855824,
-                "drawdown": 0.01618286442827593,
+                "returnPct": -0.014759186642185342,
+                "drawdown": 0.015960711704626734,
                 "closedTrades": 11,
                 "winRate": 0.2727272727272727,
-                "netPnl": -151.1074070585562,
-                "grossFees": 130.07700502809809,
-                "rebatesCredited": 32.51925125702452,
-                "expectancy": -13.73703700532329
+                "netPnl": -147.5918664218519,
+                "grossFees": 126.41875728661506,
+                "rebatesCredited": 31.604689321653765,
+                "expectancy": -13.417442401986536
               },
               {
                 "returnPct": -0.034234174303779216,
@@ -352024,14 +352024,14 @@
             "id": "longer-hold",
             "folds": [
               {
-                "returnPct": -0.015110740705855824,
-                "drawdown": 0.01618286442827593,
+                "returnPct": -0.014759186642185342,
+                "drawdown": 0.015960711704626734,
                 "closedTrades": 11,
                 "winRate": 0.2727272727272727,
-                "netPnl": -151.1074070585562,
-                "grossFees": 130.07700502809809,
-                "rebatesCredited": 32.51925125702452,
-                "expectancy": -13.73703700532329
+                "netPnl": -147.5918664218519,
+                "grossFees": 126.41875728661506,
+                "rebatesCredited": 31.604689321653765,
+                "expectancy": -13.417442401986536
               },
               {
                 "returnPct": -0.034234174303779216,
@@ -352051,14 +352051,14 @@
             "id": "pattern-confirmation",
             "folds": [
               {
-                "returnPct": -0.015110740705855824,
-                "drawdown": 0.01618286442827593,
+                "returnPct": -0.014759186642185342,
+                "drawdown": 0.015960711704626734,
                 "closedTrades": 11,
                 "winRate": 0.2727272727272727,
-                "netPnl": -151.1074070585562,
-                "grossFees": 130.07700502809809,
-                "rebatesCredited": 32.51925125702452,
-                "expectancy": -13.73703700532329
+                "netPnl": -147.5918664218519,
+                "grossFees": 126.41875728661506,
+                "rebatesCredited": 31.604689321653765,
+                "expectancy": -13.417442401986536
               },
               {
                 "returnPct": -0.034234174303779216,
@@ -352078,14 +352078,14 @@
             "id": "regime-block",
             "folds": [
               {
-                "returnPct": -0.015110740705855824,
-                "drawdown": 0.01618286442827593,
+                "returnPct": -0.014759186642185342,
+                "drawdown": 0.015960711704626734,
                 "closedTrades": 11,
                 "winRate": 0.2727272727272727,
-                "netPnl": -151.1074070585562,
-                "grossFees": 130.07700502809809,
-                "rebatesCredited": 32.51925125702452,
-                "expectancy": -13.73703700532329
+                "netPnl": -147.5918664218519,
+                "grossFees": 126.41875728661506,
+                "rebatesCredited": 31.604689321653765,
+                "expectancy": -13.417442401986536
               },
               {
                 "returnPct": -0.034234174303779216,
@@ -352132,14 +352132,14 @@
             "id": "aggressive-day-hold",
             "folds": [
               {
-                "returnPct": -0.013895614340168503,
-                "drawdown": 0.018721234039699428,
+                "returnPct": -0.016190374419431466,
+                "drawdown": 0.02100476443617705,
                 "closedTrades": 5,
                 "winRate": 0.2,
-                "netPnl": -138.95614340168498,
-                "grossFees": 66.80900958689323,
-                "rebatesCredited": 16.702252396723306,
-                "expectancy": -27.791228680336996
+                "netPnl": -161.90374419431572,
+                "grossFees": 66.74001153890737,
+                "rebatesCredited": 16.685002884726842,
+                "expectancy": -32.38074883886314
               },
               {
                 "returnPct": -0.050599256487830646,
@@ -352159,14 +352159,14 @@
             "id": "aggressive-day-hold+regime-block",
             "folds": [
               {
-                "returnPct": -0.013895614340168503,
-                "drawdown": 0.018721234039699428,
+                "returnPct": -0.016190374419431466,
+                "drawdown": 0.02100476443617705,
                 "closedTrades": 5,
                 "winRate": 0.2,
-                "netPnl": -138.95614340168498,
-                "grossFees": 66.80900958689323,
-                "rebatesCredited": 16.702252396723306,
-                "expectancy": -27.791228680336996
+                "netPnl": -161.90374419431572,
+                "grossFees": 66.74001153890737,
+                "rebatesCredited": 16.685002884726842,
+                "expectancy": -32.38074883886314
               },
               {
                 "returnPct": -0.050599256487830646,
@@ -352347,40 +352347,40 @@
         ],
         "finalTest": {
           "candidate": {
-            "returnPct": -0.008784715605303972,
-            "drawdown": 0.014843049934172679,
-            "closedTrades": 19,
-            "winRate": 0.3684210526315789,
-            "netPnl": -87.84715605304156,
-            "grossFees": 219.60019461034673,
-            "rebatesCredited": 54.90004865258668,
-            "expectancy": -4.6235345291074506
+            "returnPct": -0.010850299846091002,
+            "drawdown": 0.015150655958646802,
+            "closedTrades": 20,
+            "winRate": 0.35,
+            "netPnl": -108.50299846091167,
+            "grossFees": 234.39527400370278,
+            "rebatesCredited": 58.598818500925695,
+            "expectancy": -5.425149923045583
           },
           "baseline": {
-            "returnPct": -0.008784715605303972,
-            "drawdown": 0.014843049934172679,
-            "closedTrades": 19,
-            "winRate": 0.3684210526315789,
-            "netPnl": -87.84715605304156,
-            "grossFees": 219.60019461034673,
-            "rebatesCredited": 54.90004865258668,
-            "expectancy": -4.6235345291074506
+            "returnPct": -0.010850299846091002,
+            "drawdown": 0.015150655958646802,
+            "closedTrades": 20,
+            "winRate": 0.35,
+            "netPnl": -108.50299846091167,
+            "grossFees": 234.39527400370278,
+            "rebatesCredited": 58.598818500925695,
+            "expectancy": -5.425149923045583
           }
         },
         "stress": {
-          "returnPct": -0.018689266923114154,
-          "drawdown": 0.02086283448652247,
-          "closedTrades": 19,
-          "winRate": 0.2631578947368421,
-          "netPnl": -186.8926692311447,
-          "grossFees": 218.3923072095264,
+          "returnPct": -0.02134318749551112,
+          "drawdown": 0.023510876721428986,
+          "closedTrades": 20,
+          "winRate": 0.25,
+          "netPnl": -213.43187495511407,
+          "grossFees": 233.03224349508284,
           "rebatesCredited": 0,
-          "expectancy": -9.836456275323405
+          "expectancy": -10.671593747755704
         },
         "passed": false,
-        "selectionEnd": 1795190400,
+        "selectionEnd": 1795201200,
         "historyStart": 1792533600,
-        "registeredAt": "2026-11-30T23:27:36.309Z",
+        "registeredAt": "2026-12-01T02:06:59.342Z",
         "reason": "No approach beat the current rules on the unseen newest 25%; current rules kept and every losing experiment recorded."
       },
       "ADA-USD": {
@@ -352394,149 +352394,149 @@
             "id": "current",
             "folds": [
               {
-                "returnPct": 0.0071506981641608946,
-                "drawdown": 0.004339053725849799,
+                "returnPct": 0.014508735868557596,
+                "drawdown": 0.003346564486987729,
                 "closedTrades": 7,
-                "winRate": 0.7142857142857143,
-                "netPnl": 71.50698164160966,
-                "grossFees": 78.94529408076545,
-                "rebatesCredited": 19.736323520191362,
-                "expectancy": 10.215283091658522
+                "winRate": 0.8571428571428571,
+                "netPnl": 145.08735868557395,
+                "grossFees": 79.36430002604389,
+                "rebatesCredited": 19.841075006510973,
+                "expectancy": 20.726765526510565
               },
               {
-                "returnPct": -0.005145530292034164,
+                "returnPct": -0.006015199106000728,
                 "drawdown": 0.020806262006220863,
-                "closedTrades": 6,
-                "winRate": 0.5,
-                "netPnl": -51.455302920340195,
-                "grossFees": 70.8618666783282,
-                "rebatesCredited": 17.71546666958205,
-                "expectancy": -8.5758838200567
+                "closedTrades": 7,
+                "winRate": 0.42857142857142855,
+                "netPnl": -60.15199106000585,
+                "grossFees": 85.74745167828422,
+                "rebatesCredited": 21.436862919571055,
+                "expectancy": -8.593141580000836
               }
             ],
-            "score": -0.025951792298255026,
+            "score": -0.02682146111222159,
             "eligible": true
           },
           {
             "id": "longer-hold",
             "folds": [
               {
-                "returnPct": 0.0071506981641608946,
-                "drawdown": 0.004339053725849799,
+                "returnPct": 0.014508735868557596,
+                "drawdown": 0.003346564486987729,
                 "closedTrades": 7,
-                "winRate": 0.7142857142857143,
-                "netPnl": 71.50698164160966,
-                "grossFees": 78.94529408076545,
-                "rebatesCredited": 19.736323520191362,
-                "expectancy": 10.215283091658522
+                "winRate": 0.8571428571428571,
+                "netPnl": 145.08735868557395,
+                "grossFees": 79.36430002604389,
+                "rebatesCredited": 19.841075006510973,
+                "expectancy": 20.726765526510565
               },
               {
-                "returnPct": -0.005145530292034164,
+                "returnPct": -0.006015199106000728,
                 "drawdown": 0.020806262006220863,
-                "closedTrades": 6,
-                "winRate": 0.5,
-                "netPnl": -51.455302920340195,
-                "grossFees": 70.8618666783282,
-                "rebatesCredited": 17.71546666958205,
-                "expectancy": -8.5758838200567
+                "closedTrades": 7,
+                "winRate": 0.42857142857142855,
+                "netPnl": -60.15199106000585,
+                "grossFees": 85.74745167828422,
+                "rebatesCredited": 21.436862919571055,
+                "expectancy": -8.593141580000836
               }
             ],
-            "score": -0.025951792298255026,
+            "score": -0.02682146111222159,
             "eligible": true
           },
           {
             "id": "pattern-confirmation",
             "folds": [
               {
-                "returnPct": 0.0071506981641608946,
-                "drawdown": 0.004339053725849799,
+                "returnPct": 0.014508735868557596,
+                "drawdown": 0.003346564486987729,
                 "closedTrades": 7,
-                "winRate": 0.7142857142857143,
-                "netPnl": 71.50698164160966,
-                "grossFees": 78.94529408076545,
-                "rebatesCredited": 19.736323520191362,
-                "expectancy": 10.215283091658522
+                "winRate": 0.8571428571428571,
+                "netPnl": 145.08735868557395,
+                "grossFees": 79.36430002604389,
+                "rebatesCredited": 19.841075006510973,
+                "expectancy": 20.726765526510565
               },
               {
-                "returnPct": -0.005145530292034164,
+                "returnPct": -0.006015199106000728,
                 "drawdown": 0.020806262006220863,
-                "closedTrades": 6,
-                "winRate": 0.5,
-                "netPnl": -51.455302920340195,
-                "grossFees": 70.8618666783282,
-                "rebatesCredited": 17.71546666958205,
-                "expectancy": -8.5758838200567
+                "closedTrades": 7,
+                "winRate": 0.42857142857142855,
+                "netPnl": -60.15199106000585,
+                "grossFees": 85.74745167828422,
+                "rebatesCredited": 21.436862919571055,
+                "expectancy": -8.593141580000836
               }
             ],
-            "score": -0.025951792298255026,
+            "score": -0.02682146111222159,
             "eligible": true
           },
           {
             "id": "wider-stop",
             "folds": [
               {
-                "returnPct": 0.0071506981641608946,
-                "drawdown": 0.004339053725849799,
+                "returnPct": 0.014508735868557596,
+                "drawdown": 0.003346564486987729,
                 "closedTrades": 7,
-                "winRate": 0.7142857142857143,
-                "netPnl": 71.50698164160966,
-                "grossFees": 78.94529408076545,
-                "rebatesCredited": 19.736323520191362,
-                "expectancy": 10.215283091658522
+                "winRate": 0.8571428571428571,
+                "netPnl": 145.08735868557395,
+                "grossFees": 79.36430002604389,
+                "rebatesCredited": 19.841075006510973,
+                "expectancy": 20.726765526510565
               },
               {
-                "returnPct": -0.005145530292034164,
+                "returnPct": -0.006015199106000728,
                 "drawdown": 0.020806262006220863,
-                "closedTrades": 6,
-                "winRate": 0.5,
-                "netPnl": -51.455302920340195,
-                "grossFees": 70.8618666783282,
-                "rebatesCredited": 17.71546666958205,
-                "expectancy": -8.5758838200567
+                "closedTrades": 7,
+                "winRate": 0.42857142857142855,
+                "netPnl": -60.15199106000585,
+                "grossFees": 85.74745167828422,
+                "rebatesCredited": 21.436862919571055,
+                "expectancy": -8.593141580000836
               }
             ],
-            "score": -0.025951792298255026,
+            "score": -0.02682146111222159,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold",
             "folds": [
               {
-                "returnPct": -0.018446723135442697,
-                "drawdown": 0.02816870208330146,
-                "closedTrades": 8,
-                "winRate": 0.25,
-                "netPnl": -184.46723135442318,
-                "grossFees": 111.26824257528904,
-                "rebatesCredited": 27.81706064382226,
-                "expectancy": -23.058403919302897
+                "returnPct": -0.005655415486737183,
+                "drawdown": 0.015503453115189138,
+                "closedTrades": 6,
+                "winRate": 0.3333333333333333,
+                "netPnl": -56.55415486737256,
+                "grossFees": 82.03009227205348,
+                "rebatesCredited": 20.50752306801337,
+                "expectancy": -9.425692477895426
               },
               {
-                "returnPct": -0.018038374877763635,
+                "returnPct": -0.01889677319418406,
                 "drawdown": 0.02818709964393832,
-                "closedTrades": 7,
-                "winRate": 0.2857142857142857,
-                "netPnl": -180.38374877763573,
-                "grossFees": 88.87581631688076,
-                "rebatesCredited": 22.21895407922019,
-                "expectancy": -25.769106968233675
+                "closedTrades": 8,
+                "winRate": 0.25,
+                "netPnl": -188.9677319418408,
+                "grossFees": 103.5684911577977,
+                "rebatesCredited": 25.892122789449424,
+                "expectancy": -23.6209664927301
               }
             ],
-            "score": -0.04661542521874416,
+            "score": -0.047083872838122376,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold+regime-block",
             "folds": [
               {
-                "returnPct": -0.018446723135442697,
-                "drawdown": 0.02816870208330146,
-                "closedTrades": 8,
-                "winRate": 0.25,
-                "netPnl": -184.46723135442318,
-                "grossFees": 111.26824257528904,
-                "rebatesCredited": 27.81706064382226,
-                "expectancy": -23.058403919302897
+                "returnPct": -0.005655415486737183,
+                "drawdown": 0.015503453115189138,
+                "closedTrades": 6,
+                "winRate": 0.3333333333333333,
+                "netPnl": -56.55415486737256,
+                "grossFees": 82.03009227205348,
+                "rebatesCredited": 20.50752306801337,
+                "expectancy": -9.425692477895426
               },
               {
                 "returnPct": -0.029577063611384437,
@@ -352637,14 +352637,14 @@
             "id": "longer-hold+ml-filter",
             "folds": [
               {
-                "returnPct": 0.0038840649880023193,
+                "returnPct": 0.0041713761880213494,
                 "drawdown": 0.0033465644869878817,
                 "closedTrades": 2,
                 "winRate": 1,
-                "netPnl": 38.840649880024934,
-                "grossFees": 22.518920642541783,
-                "rebatesCredited": 5.629730160635446,
-                "expectancy": 19.420324940012467
+                "netPnl": 41.713761880215166,
+                "grossFees": 22.526449646611184,
+                "rebatesCredited": 5.631612411652796,
+                "expectancy": 20.856880940107583
               },
               {
                 "returnPct": 0,
@@ -352718,14 +352718,14 @@
             "id": "regime-block",
             "folds": [
               {
-                "returnPct": -0.002389786579927568,
-                "drawdown": 0.006218802056740025,
+                "returnPct": 0.0049660932018141465,
+                "drawdown": 0.004439703010407208,
                 "closedTrades": 4,
-                "winRate": 0.5,
-                "netPnl": -23.897865799273887,
-                "grossFees": 44.89106412240629,
-                "rebatesCredited": 11.222766030601573,
-                "expectancy": -5.974466449818472
+                "winRate": 0.75,
+                "netPnl": 49.660932018139974,
+                "grossFees": 45.15341152510696,
+                "rebatesCredited": 11.28835288127674,
+                "expectancy": 12.415233004534993
               },
               {
                 "returnPct": -0.0008061497018634328,
@@ -352738,21 +352738,21 @@
                 "expectancy": -2.68716567287804
               }
             ],
-            "score": -0.008608588636667592,
+            "score": -0.004452743006069432,
             "eligible": false
           },
           {
             "id": "donchian-breakout",
             "folds": [
               {
-                "returnPct": -0.005458554539978832,
-                "drawdown": 0.007475113519739229,
+                "returnPct": -0.005582493482478094,
+                "drawdown": 0.007325675851207519,
                 "closedTrades": 1,
                 "winRate": 0,
-                "netPnl": -54.58554539978889,
-                "grossFees": 14.824733610635931,
-                "rebatesCredited": 3.706183402658983,
-                "expectancy": -54.58554539978889
+                "netPnl": -55.8249348247807,
+                "grossFees": 14.821007057616663,
+                "rebatesCredited": 3.705251764404166,
+                "expectancy": -55.8249348247807
               },
               {
                 "returnPct": -0.02392832909295921,
@@ -352771,40 +352771,40 @@
         ],
         "finalTest": {
           "candidate": {
-            "returnPct": 0.0009558121694723013,
-            "drawdown": 0.010321869313505158,
-            "closedTrades": 6,
-            "winRate": 0.5,
-            "netPnl": 9.55812169472501,
-            "grossFees": 70.79088405134196,
-            "rebatesCredited": 17.69772101283549,
-            "expectancy": 1.5930202824541684
+            "returnPct": 0.007782293863819541,
+            "drawdown": 0.007942290184486955,
+            "closedTrades": 5,
+            "winRate": 0.6,
+            "netPnl": 77.82293863819605,
+            "grossFees": 60.030773082329844,
+            "rebatesCredited": 15.007693270582461,
+            "expectancy": 15.56458772763921
           },
           "baseline": {
-            "returnPct": 0.0009558121694723013,
-            "drawdown": 0.010321869313505158,
-            "closedTrades": 6,
-            "winRate": 0.5,
-            "netPnl": 9.55812169472501,
-            "grossFees": 70.79088405134196,
-            "rebatesCredited": 17.69772101283549,
-            "expectancy": 1.5930202824541684
+            "returnPct": 0.007782293863819541,
+            "drawdown": 0.007942290184486955,
+            "closedTrades": 5,
+            "winRate": 0.6,
+            "netPnl": 77.82293863819605,
+            "grossFees": 60.030773082329844,
+            "rebatesCredited": 15.007693270582461,
+            "expectancy": 15.56458772763921
           }
         },
         "stress": {
-          "returnPct": -0.001691044150450034,
-          "drawdown": 0.012040244965454621,
-          "closedTrades": 6,
-          "winRate": 0.5,
-          "netPnl": -16.910441504498884,
-          "grossFees": 70.69607516539902,
+          "returnPct": 0.0055218786338620705,
+          "drawdown": 0.008956513390424489,
+          "closedTrades": 5,
+          "winRate": 0.6,
+          "netPnl": 55.21878633862265,
+          "grossFees": 59.96129303562711,
           "rebatesCredited": 0,
-          "expectancy": -2.8184069174164805
+          "expectancy": 11.04375726772453
         },
         "passed": false,
-        "selectionEnd": 1795190400,
+        "selectionEnd": 1795201200,
         "historyStart": 1792533600,
-        "registeredAt": "2026-11-30T23:27:36.309Z",
+        "registeredAt": "2026-12-01T02:06:59.342Z",
         "reason": "No approach beat the current rules on the unseen newest 25%; current rules kept and every losing experiment recorded."
       },
       "DOGE-USD": {
@@ -352820,189 +352820,189 @@
             "id": "regime-block",
             "folds": [
               {
-                "returnPct": -0.0021077975535790756,
-                "drawdown": 0.010212358958481913,
+                "returnPct": 0.002231711711554999,
+                "drawdown": 0.0103102530766058,
                 "closedTrades": 5,
                 "winRate": 0.6,
-                "netPnl": -21.077975535790195,
-                "grossFees": 59.90596649806548,
-                "rebatesCredited": 14.97649162451637,
-                "expectancy": -4.215595107158039
+                "netPnl": 22.31711711554799,
+                "grossFees": 60.07562047858605,
+                "rebatesCredited": 15.018905119646513,
+                "expectancy": 4.463423423109598
               },
               {
-                "returnPct": -0.022246503988268523,
-                "drawdown": 0.02807474201575043,
+                "returnPct": -0.022350510165936248,
+                "drawdown": 0.028107308721691673,
                 "closedTrades": 8,
                 "winRate": 0.375,
-                "netPnl": -222.46503988268307,
-                "grossFees": 102.62053952971986,
-                "rebatesCredited": 25.655134882429966,
-                "expectancy": -27.808129985335384
+                "netPnl": -223.50510165936714,
+                "grossFees": 102.60801954619855,
+                "rebatesCredited": 25.652004886549637,
+                "expectancy": -27.938137707420893
               }
             ],
-            "score": -0.05032124600401895,
+            "score": -0.05045781888762792,
             "eligible": true
           },
           {
             "id": "regime-block+ml-filter",
             "folds": [
               {
-                "returnPct": -0.0021077975535790756,
-                "drawdown": 0.010212358958481913,
+                "returnPct": 0.002231711711554999,
+                "drawdown": 0.0103102530766058,
                 "closedTrades": 5,
                 "winRate": 0.6,
-                "netPnl": -21.077975535790195,
-                "grossFees": 59.90596649806548,
-                "rebatesCredited": 14.97649162451637,
-                "expectancy": -4.215595107158039
+                "netPnl": 22.31711711554799,
+                "grossFees": 60.07562047858605,
+                "rebatesCredited": 15.018905119646513,
+                "expectancy": 4.463423423109598
               },
               {
-                "returnPct": -0.022246503988268523,
-                "drawdown": 0.02807474201575043,
+                "returnPct": -0.022350510165936248,
+                "drawdown": 0.028107308721691673,
                 "closedTrades": 8,
                 "winRate": 0.375,
-                "netPnl": -222.46503988268307,
-                "grossFees": 102.62053952971986,
-                "rebatesCredited": 25.655134882429966,
-                "expectancy": -27.808129985335384
+                "netPnl": -223.50510165936714,
+                "grossFees": 102.60801954619855,
+                "rebatesCredited": 25.652004886549637,
+                "expectancy": -27.938137707420893
               }
             ],
-            "score": -0.05032124600401895,
+            "score": -0.05045781888762792,
             "eligible": true
           },
           {
             "id": "current",
             "folds": [
               {
-                "returnPct": 0.005431303128421678,
-                "drawdown": 0.01030396425625853,
+                "returnPct": 0.009803597495173016,
+                "drawdown": 0.0103102530766058,
                 "closedTrades": 6,
                 "winRate": 0.6666666666666666,
-                "netPnl": 54.31303128421698,
-                "grossFees": 71.22449550349863,
-                "rebatesCredited": 17.806123875874658,
-                "expectancy": 9.052171880702831
+                "netPnl": 98.03597495172818,
+                "grossFees": 71.44337009258429,
+                "rebatesCredited": 17.860842523146072,
+                "expectancy": 16.339329158621364
               },
               {
-                "returnPct": -0.042148378851430246,
-                "drawdown": 0.04996212212474118,
-                "closedTrades": 16,
-                "winRate": 0.375,
-                "netPnl": -421.4837885143004,
-                "grossFees": 206.8273335624874,
-                "rebatesCredited": 51.70683339062185,
-                "expectancy": -26.342736782143774
+                "returnPct": -0.04329691518413328,
+                "drawdown": 0.04999395544108672,
+                "closedTrades": 17,
+                "winRate": 0.35294117647058826,
+                "netPnl": -432.96915184133485,
+                "grossFees": 221.12783480644887,
+                "rebatesCredited": 55.28195870161222,
+                "expectancy": -25.46877363772558
               }
             ],
-            "score": -0.09211050097617143,
+            "score": -0.09329087062522001,
             "eligible": true
           },
           {
             "id": "wider-stop",
             "folds": [
               {
-                "returnPct": 0.005431303128421678,
-                "drawdown": 0.01030396425625853,
+                "returnPct": 0.009803597495173016,
+                "drawdown": 0.0103102530766058,
                 "closedTrades": 6,
                 "winRate": 0.6666666666666666,
-                "netPnl": 54.31303128421698,
-                "grossFees": 71.22449550349863,
-                "rebatesCredited": 17.806123875874658,
-                "expectancy": 9.052171880702831
+                "netPnl": 98.03597495172818,
+                "grossFees": 71.44337009258429,
+                "rebatesCredited": 17.860842523146072,
+                "expectancy": 16.339329158621364
               },
               {
-                "returnPct": -0.042148378851430246,
-                "drawdown": 0.04996212212474118,
-                "closedTrades": 16,
-                "winRate": 0.375,
-                "netPnl": -421.4837885143004,
-                "grossFees": 206.8273335624874,
-                "rebatesCredited": 51.70683339062185,
-                "expectancy": -26.342736782143774
+                "returnPct": -0.04329691518413328,
+                "drawdown": 0.04999395544108672,
+                "closedTrades": 17,
+                "winRate": 0.35294117647058826,
+                "netPnl": -432.96915184133485,
+                "grossFees": 221.12783480644887,
+                "rebatesCredited": 55.28195870161222,
+                "expectancy": -25.46877363772558
               }
             ],
-            "score": -0.09211050097617143,
+            "score": -0.09329087062522001,
             "eligible": true
           },
           {
             "id": "longer-hold",
             "folds": [
               {
-                "returnPct": -0.0019983637130135323,
-                "drawdown": 0.01077483204780485,
-                "closedTrades": 15,
-                "winRate": 0.4666666666666667,
-                "netPnl": -19.98363713013242,
-                "grossFees": 171.515858402878,
-                "rebatesCredited": 42.8789646007195,
-                "expectancy": -1.3322424753421613
+                "returnPct": 0.0002373338061814138,
+                "drawdown": 0.011034340348040354,
+                "closedTrades": 14,
+                "winRate": 0.5,
+                "netPnl": 2.3733380618113173,
+                "grossFees": 160.66952426745303,
+                "rebatesCredited": 40.16738106686326,
+                "expectancy": 0.16952414727223694
               },
               {
-                "returnPct": -0.04730998149182578,
-                "drawdown": 0.05276413456166312,
-                "closedTrades": 30,
-                "winRate": 0.43333333333333335,
-                "netPnl": -473.09981491825215,
-                "grossFees": 344.9976521242305,
-                "rebatesCredited": 86.24941303105763,
-                "expectancy": -15.769993830608405
+                "returnPct": -0.0484523286736865,
+                "drawdown": 0.052795873989806306,
+                "closedTrades": 31,
+                "winRate": 0.41935483870967744,
+                "netPnl": -484.52328673686765,
+                "grossFees": 359.2062671099599,
+                "rebatesCredited": 89.80156677748998,
+                "expectancy": -15.629783443124763
               }
             ],
-            "score": -0.1000741160534889,
+            "score": -0.1012482026634928,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold+regime-block",
             "folds": [
               {
-                "returnPct": -0.008930570206847552,
-                "drawdown": 0.01497795893930877,
+                "returnPct": -0.00342460391077293,
+                "drawdown": 0.012532886649900375,
                 "closedTrades": 5,
-                "winRate": 0.2,
-                "netPnl": -89.30570206847446,
-                "grossFees": 70.6918994414659,
-                "rebatesCredited": 17.672974860366477,
-                "expectancy": -17.86114041369489
+                "winRate": 0.4,
+                "netPnl": -34.24603910773048,
+                "grossFees": 67.31922863547204,
+                "rebatesCredited": 16.82980715886801,
+                "expectancy": -6.849207821546097
               },
               {
-                "returnPct": -0.05331939668956329,
-                "drawdown": 0.055325936311591974,
+                "returnPct": -0.05333178444621244,
+                "drawdown": 0.05533829781173554,
                 "closedTrades": 7,
                 "winRate": 0,
-                "netPnl": -533.1939668956318,
-                "grossFees": 97.41228465920395,
-                "rebatesCredited": 24.353071164800987,
-                "expectancy": -76.17056669937597
+                "netPnl": -533.3178444621259,
+                "grossFees": 97.41081266105958,
+                "rebatesCredited": 24.352703165264895,
+                "expectancy": -76.1882634945894
               }
             ],
-            "score": -0.10864533300115527,
+            "score": -0.10867008225794798,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold",
             "folds": [
               {
-                "returnPct": -0.03224786921798113,
-                "drawdown": 0.036886150473397536,
-                "closedTrades": 13,
-                "winRate": 0.23076923076923078,
-                "netPnl": -322.4786921798123,
-                "grossFees": 176.16234041035221,
-                "rebatesCredited": 44.040585102588054,
-                "expectancy": -24.806053244600946
+                "returnPct": -0.02757000609490824,
+                "drawdown": 0.034160243721831345,
+                "closedTrades": 12,
+                "winRate": 0.25,
+                "netPnl": -275.7000609490774,
+                "grossFees": 162.14387669185993,
+                "rebatesCredited": 40.53596917296498,
+                "expectancy": -22.975005079089783
               },
               {
-                "returnPct": -0.05691409586204354,
-                "drawdown": 0.05691409586204354,
-                "closedTrades": 15,
-                "winRate": 0.26666666666666666,
-                "netPnl": -569.1409586204388,
-                "grossFees": 195.18681312825032,
-                "rebatesCredited": 48.79670328206258,
-                "expectancy": -37.94273057469592
+                "returnPct": -0.05880484361666476,
+                "drawdown": 0.05880484361666476,
+                "closedTrades": 16,
+                "winRate": 0.25,
+                "netPnl": -588.0484361666465,
+                "grossFees": 209.25978310807014,
+                "rebatesCredited": 52.314945777017535,
+                "expectancy": -36.75302726041541
               }
             ],
-            "score": -0.11382819172408708,
+            "score": -0.11760968723332953,
             "eligible": true
           },
           {
@@ -353036,14 +353036,14 @@
             "id": "rsi-reversion",
             "folds": [
               {
-                "returnPct": 0.011307399067114601,
-                "drawdown": 0.002434204367566984,
-                "closedTrades": 1,
+                "returnPct": 0.014409354095365052,
+                "drawdown": 0.002965726278885268,
+                "closedTrades": 2,
                 "winRate": 1,
-                "netPnl": 113.0739906711454,
-                "grossFees": 11.398785566928037,
-                "rebatesCredited": 2.8496963917320093,
-                "expectancy": 113.0739906711454
+                "netPnl": 144.0935409536508,
+                "grossFees": 22.708643726754406,
+                "rebatesCredited": 5.677160931688602,
+                "expectancy": 72.0467704768254
               },
               {
                 "returnPct": 0,
@@ -353090,14 +353090,14 @@
             "id": "ema-trend-pullback",
             "folds": [
               {
-                "returnPct": -0.008281382228190705,
-                "drawdown": 0.008281382228190705,
-                "closedTrades": 1,
+                "returnPct": -0.0133393935185175,
+                "drawdown": 0.0133393935185175,
+                "closedTrades": 2,
                 "winRate": 0,
-                "netPnl": -82.81382228190796,
-                "grossFees": 14.739857809436877,
-                "rebatesCredited": 3.6849644523592193,
-                "expectancy": -82.81382228190796
+                "netPnl": -133.3939351851743,
+                "grossFees": 29.500014589891254,
+                "rebatesCredited": 7.375003647472814,
+                "expectancy": -66.69696759258716
               },
               {
                 "returnPct": -0.013659753481299958,
@@ -353117,27 +353117,27 @@
             "id": "higher-reward",
             "folds": [
               {
-                "returnPct": 0.0037743006553031594,
-                "drawdown": 0.00493906862212412,
+                "returnPct": 0.004167744498728098,
+                "drawdown": 0.004946321570977902,
                 "closedTrades": 1,
                 "winRate": 1,
-                "netPnl": 37.74300655303077,
-                "grossFees": 11.285661826542933,
-                "rebatesCredited": 2.8214154566357332,
-                "expectancy": 37.74300655303077
+                "netPnl": 41.67744498728093,
+                "grossFees": 11.291570131036863,
+                "rebatesCredited": 2.822892532759216,
+                "expectancy": 41.67744498728093
               },
               {
-                "returnPct": -0.008084323001888879,
+                "returnPct": -0.00916830736719312,
                 "drawdown": 0.021250900334010572,
-                "closedTrades": 3,
-                "winRate": 0.3333333333333333,
-                "netPnl": -80.8432300188889,
-                "grossFees": 40.542466133283455,
-                "rebatesCredited": 10.135616533320864,
-                "expectancy": -26.947743339629636
+                "closedTrades": 4,
+                "winRate": 0.25,
+                "netPnl": -91.68307367193317,
+                "grossFees": 55.37755801666079,
+                "rebatesCredited": 13.844389504165198,
+                "expectancy": -22.920768417983293
               }
             ],
-            "score": -0.02933522333589945,
+            "score": -0.030419207701203693,
             "eligible": false
           },
           {
@@ -353171,66 +353171,66 @@
             "id": "pattern-confirmation",
             "folds": [
               {
-                "returnPct": 0.011720582349709184,
-                "drawdown": 0.004910779636972282,
+                "returnPct": 0.011825742721400639,
+                "drawdown": 0.004910779636972175,
                 "closedTrades": 3,
                 "winRate": 1,
-                "netPnl": 117.20582349709103,
-                "grossFees": 34.00686328196753,
-                "rebatesCredited": 8.501715820491883,
-                "expectancy": 39.068607832363675
+                "netPnl": 118.2574272140061,
+                "grossFees": 34.01001064991118,
+                "rebatesCredited": 8.502502662477795,
+                "expectancy": 39.4191424046687
               },
               {
-                "returnPct": -0.008630533900559203,
+                "returnPct": -0.010582621414061577,
                 "drawdown": 0.028432758581699524,
-                "closedTrades": 6,
-                "winRate": 0.5,
-                "netPnl": -86.30533900559178,
-                "grossFees": 81.65603163291567,
-                "rebatesCredited": 20.414007908228918,
-                "expectancy": -14.384223167598629
+                "closedTrades": 7,
+                "winRate": 0.42857142857142855,
+                "netPnl": -105.8262141406157,
+                "grossFees": 96.45683461431008,
+                "rebatesCredited": 24.11420865357752,
+                "expectancy": -15.11803059151653
               }
             ],
-            "score": -0.03706329248225873,
+            "score": -0.0390153799957611,
             "eligible": false
           }
         ],
         "finalTest": {
           "candidate": {
-            "returnPct": -0.011482321264292841,
-            "drawdown": 0.022855813020708285,
+            "returnPct": -0.011047770423366092,
+            "drawdown": 0.022602662158720255,
             "closedTrades": 4,
             "winRate": 0.25,
-            "netPnl": -114.82321264292877,
-            "grossFees": 47.94122910654174,
-            "rebatesCredited": 11.985307276635435,
-            "expectancy": -28.70580316073219
+            "netPnl": -110.47770423366163,
+            "grossFees": 47.963982679772386,
+            "rebatesCredited": 11.990995669943096,
+            "expectancy": -27.619426058415407
           },
           "baseline": {
-            "returnPct": -0.0002620817467490269,
-            "drawdown": 0.019496853333505253,
+            "returnPct": -0.0015543680721430064,
+            "drawdown": 0.019065825668466267,
             "closedTrades": 7,
             "winRate": 0.42857142857142855,
-            "netPnl": -2.620817467489559,
-            "grossFees": 85.52136587175474,
-            "rebatesCredited": 21.380341467938685,
-            "expectancy": -0.37440249535565123
+            "netPnl": -15.54368072143005,
+            "grossFees": 85.37495841665557,
+            "rebatesCredited": 21.343739604163893,
+            "expectancy": -2.22052581734715
           }
         },
         "stress": {
-          "returnPct": -0.01328846781073371,
-          "drawdown": 0.024242141769095192,
+          "returnPct": -0.01285505991593709,
+          "drawdown": 0.023989662102670874,
           "closedTrades": 4,
           "winRate": 0.25,
-          "netPnl": -132.88467810733755,
-          "grossFees": 47.89561251463929,
+          "netPnl": -128.55059915936965,
+          "grossFees": 47.91832960431141,
           "rebatesCredited": 0,
-          "expectancy": -33.22116952683439
+          "expectancy": -32.13764978984241
         },
         "passed": false,
-        "selectionEnd": 1795190400,
+        "selectionEnd": 1795201200,
         "historyStart": 1792533600,
-        "registeredAt": "2026-11-30T23:27:36.309Z",
+        "registeredAt": "2026-12-01T02:06:59.342Z",
         "reason": "No approach beat the current rules on the unseen newest 25%; current rules kept and every losing experiment recorded."
       },
       "LINK-USD": {
@@ -353246,162 +353246,162 @@
             "id": "regime-block",
             "folds": [
               {
-                "returnPct": -0.013263229048879657,
-                "drawdown": 0.01706960813420992,
-                "closedTrades": 7,
-                "winRate": 0.2857142857142857,
-                "netPnl": -132.6322904887968,
-                "grossFees": 88.50447113861718,
-                "rebatesCredited": 22.126117784654294,
-                "expectancy": -18.947470069828114
+                "returnPct": -0.01420414606963277,
+                "drawdown": 0.01738620247059589,
+                "closedTrades": 8,
+                "winRate": 0.25,
+                "netPnl": -142.04146069632884,
+                "grossFees": 103.24071795155405,
+                "rebatesCredited": 25.81017948788851,
+                "expectancy": -17.755182587041105
               },
               {
-                "returnPct": -0.01291312794161513,
-                "drawdown": 0.019684769482057888,
+                "returnPct": -0.01403112512980042,
+                "drawdown": 0.020636948132700086,
                 "closedTrades": 9,
                 "winRate": 0.4444444444444444,
-                "netPnl": -129.13127941615102,
-                "grossFees": 114.42419265595497,
-                "rebatesCredited": 28.606048163988742,
-                "expectancy": -14.34791993512789
+                "netPnl": -140.31125129800526,
+                "grossFees": 114.3559443132869,
+                "rebatesCredited": 28.588986078321724,
+                "expectancy": -15.590139033111695
               }
             ],
-            "score": -0.032597897423673014,
-            "eligible": true
-          },
-          {
-            "id": "longer-hold",
-            "folds": [
-              {
-                "returnPct": -0.020627828770581256,
-                "drawdown": 0.028195724733226235,
-                "closedTrades": 19,
-                "winRate": 0.3684210526315789,
-                "netPnl": -206.2782877058126,
-                "grossFees": 221.2169386950524,
-                "rebatesCredited": 55.3042346737631,
-                "expectancy": -10.856751984516453
-              },
-              {
-                "returnPct": -0.025913300594194697,
-                "drawdown": 0.03717559907161247,
-                "closedTrades": 29,
-                "winRate": 0.41379310344827586,
-                "netPnl": -259.1330059419443,
-                "grossFees": 339.9927390966661,
-                "rebatesCredited": 84.99818477416653,
-                "expectancy": -8.935620894549803
-              }
-            ],
-            "score": -0.06308889966580716,
+            "score": -0.03466807326250051,
             "eligible": true
           },
           {
             "id": "current",
             "folds": [
               {
-                "returnPct": -0.003226593824265183,
-                "drawdown": 0.01706960813420992,
-                "closedTrades": 8,
-                "winRate": 0.375,
-                "netPnl": -32.26593824265197,
-                "grossFees": 99.73524119875779,
-                "rebatesCredited": 24.933810299689448,
-                "expectancy": -4.033242280331496
+                "returnPct": -0.004161617339206714,
+                "drawdown": 0.01738620247059589,
+                "closedTrades": 9,
+                "winRate": 0.3333333333333333,
+                "netPnl": -41.61617339206702,
+                "grossFees": 114.62170242123814,
+                "rebatesCredited": 28.655425605309535,
+                "expectancy": -4.624019265785225
               },
               {
-                "returnPct": -0.027607681305306324,
-                "drawdown": 0.04076502759993989,
-                "closedTrades": 15,
-                "winRate": 0.4,
-                "netPnl": -276.07681305306147,
-                "grossFees": 193.9461162854938,
-                "rebatesCredited": 48.48652907137345,
-                "expectancy": -18.405120870204097
+                "returnPct": -0.026324428316725244,
+                "drawdown": 0.03985152292332286,
+                "closedTrades": 16,
+                "winRate": 0.4375,
+                "netPnl": -263.2442831672526,
+                "grossFees": 208.71576540316642,
+                "rebatesCredited": 52.178941350791604,
+                "expectancy": -16.452767697953288
               }
             ],
-            "score": -0.06837270890524622,
+            "score": -0.0661759512400481,
             "eligible": true
           },
           {
             "id": "wider-stop",
             "folds": [
               {
-                "returnPct": -0.003226593824265183,
-                "drawdown": 0.01706960813420992,
-                "closedTrades": 8,
-                "winRate": 0.375,
-                "netPnl": -32.26593824265197,
-                "grossFees": 99.73524119875779,
-                "rebatesCredited": 24.933810299689448,
-                "expectancy": -4.033242280331496
+                "returnPct": -0.004161617339206714,
+                "drawdown": 0.01738620247059589,
+                "closedTrades": 9,
+                "winRate": 0.3333333333333333,
+                "netPnl": -41.61617339206702,
+                "grossFees": 114.62170242123814,
+                "rebatesCredited": 28.655425605309535,
+                "expectancy": -4.624019265785225
               },
               {
-                "returnPct": -0.027607681305306324,
-                "drawdown": 0.04076502759993989,
-                "closedTrades": 15,
-                "winRate": 0.4,
-                "netPnl": -276.07681305306147,
-                "grossFees": 193.9461162854938,
-                "rebatesCredited": 48.48652907137345,
-                "expectancy": -18.405120870204097
+                "returnPct": -0.026324428316725244,
+                "drawdown": 0.03985152292332286,
+                "closedTrades": 16,
+                "winRate": 0.4375,
+                "netPnl": -263.2442831672526,
+                "grossFees": 208.71576540316642,
+                "rebatesCredited": 52.178941350791604,
+                "expectancy": -16.452767697953288
               }
             ],
-            "score": -0.06837270890524622,
+            "score": -0.0661759512400481,
+            "eligible": true
+          },
+          {
+            "id": "longer-hold",
+            "folds": [
+              {
+                "returnPct": -0.01776580792484765,
+                "drawdown": 0.024414294027704817,
+                "closedTrades": 20,
+                "winRate": 0.4,
+                "netPnl": -177.65807924847616,
+                "grossFees": 232.753244579881,
+                "rebatesCredited": 58.18831114497025,
+                "expectancy": -8.882903962423807
+              },
+              {
+                "returnPct": -0.03276312411728959,
+                "drawdown": 0.04171742412336843,
+                "closedTrades": 30,
+                "winRate": 0.4,
+                "netPnl": -327.631241172895,
+                "grossFees": 355.5478578438487,
+                "rebatesCredited": 88.88696446096218,
+                "expectancy": -10.921041372429833
+              }
+            ],
+            "score": -0.07448054824065803,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold+regime-block",
             "folds": [
               {
-                "returnPct": -0.014499565117139719,
-                "drawdown": 0.01676543524343921,
-                "closedTrades": 8,
-                "winRate": 0.25,
-                "netPnl": -144.99565117139662,
-                "grossFees": 107.3053573111151,
-                "rebatesCredited": 26.826339327778776,
-                "expectancy": -18.124456396424577
+                "returnPct": -0.006515381160401012,
+                "drawdown": 0.013854751758009468,
+                "closedTrades": 7,
+                "winRate": 0.2857142857142857,
+                "netPnl": -65.15381160401051,
+                "grossFees": 89.35982722275453,
+                "rebatesCredited": 22.339956805688633,
+                "expectancy": -9.307687372001501
               },
               {
-                "returnPct": -0.03906847726840788,
-                "drawdown": 0.04145004122640966,
-                "closedTrades": 7,
-                "winRate": 0.14285714285714285,
-                "netPnl": -390.6847726840766,
-                "grossFees": 87.28268469528854,
-                "rebatesCredited": 21.820671173822134,
-                "expectancy": -55.81211038343952
+                "returnPct": -0.03726091004422197,
+                "drawdown": 0.039577932830361796,
+                "closedTrades": 6,
+                "winRate": 0.16666666666666666,
+                "netPnl": -372.60910044221777,
+                "grossFees": 76.50899825484773,
+                "rebatesCredited": 19.12724956371193,
+                "expectancy": -62.101516740369625
               }
             ],
-            "score": -0.08051851849481753,
+            "score": -0.07683884287458376,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold",
             "folds": [
               {
-                "returnPct": -0.01761728552214281,
-                "drawdown": 0.024430378024050514,
+                "returnPct": -0.019406468167921593,
+                "drawdown": 0.02319063560681352,
                 "closedTrades": 11,
                 "winRate": 0.2727272727272727,
-                "netPnl": -176.17285522142768,
-                "grossFees": 143.500729117233,
-                "rebatesCredited": 35.87518227930825,
-                "expectancy": -16.01571411103888
+                "netPnl": -194.06468167921096,
+                "grossFees": 143.561230589056,
+                "rebatesCredited": 35.890307647264,
+                "expectancy": -17.64224378901918
               },
               {
-                "returnPct": -0.0787500777443247,
-                "drawdown": 0.0787500777443247,
-                "closedTrades": 17,
-                "winRate": 0.11764705882352941,
-                "netPnl": -787.500777443246,
-                "grossFees": 221.27016661513414,
-                "rebatesCredited": 55.317541653783536,
-                "expectancy": -46.32357514372035
+                "returnPct": -0.07987226591778109,
+                "drawdown": 0.08014117564374758,
+                "closedTrades": 18,
+                "winRate": 0.1111111111111111,
+                "netPnl": -798.7226591778135,
+                "grossFees": 235.0541046572611,
+                "rebatesCredited": 58.76352616431527,
+                "expectancy": -44.373481065434085
               }
             ],
-            "score": -0.1575001554886494,
+            "score": -0.16001344156152866,
             "eligible": true
           },
           {
@@ -353435,14 +353435,14 @@
             "id": "rsi-reversion",
             "folds": [
               {
-                "returnPct": 0.014504727955354974,
-                "drawdown": 0.0021315152475525497,
-                "closedTrades": 1,
-                "winRate": 1,
-                "netPnl": 145.04727955354963,
-                "grossFees": 11.446799515944287,
-                "rebatesCredited": 2.8616998789860717,
-                "expectancy": 145.04727955354963
+                "returnPct": 0.01419939334147275,
+                "drawdown": 0.004610257128172602,
+                "closedTrades": 2,
+                "winRate": 0.5,
+                "netPnl": 141.99393341472773,
+                "grossFees": 22.66840737159236,
+                "rebatesCredited": 5.66710184289809,
+                "expectancy": 70.99696670736387
               },
               {
                 "returnPct": 0,
@@ -353489,6 +353489,87 @@
             "id": "higher-reward",
             "folds": [
               {
+                "returnPct": 0.0042596769609892365,
+                "drawdown": 0.004361462449015137,
+                "closedTrades": 1,
+                "winRate": 1,
+                "netPnl": 42.59676960989295,
+                "grossFees": 11.292950671078328,
+                "rebatesCredited": 2.823237667769582,
+                "expectancy": 42.59676960989295
+              },
+              {
+                "returnPct": 0.00008674307745041005,
+                "drawdown": 0.01777823709428912,
+                "closedTrades": 4,
+                "winRate": 0.5,
+                "netPnl": 0.8674307745063228,
+                "grossFees": 55.66812033271087,
+                "rebatesCredited": 13.917030083177718,
+                "expectancy": 0.2168576936265807
+              }
+            ],
+            "score": -0.01769149401683871,
+            "eligible": false
+          },
+          {
+            "id": "pattern-confirmation",
+            "folds": [
+              {
+                "returnPct": 0.009049193953802387,
+                "drawdown": 0.010614810396414032,
+                "closedTrades": 5,
+                "winRate": 0.6,
+                "netPnl": 90.49193953802293,
+                "grossFees": 59.73838764866047,
+                "rebatesCredited": 14.934596912165118,
+                "expectancy": 18.098387907604586
+              },
+              {
+                "returnPct": -0.003107157278684099,
+                "drawdown": 0.021403736252448506,
+                "closedTrades": 4,
+                "winRate": 0.25,
+                "netPnl": -31.071572786838892,
+                "grossFees": 52.02590983696065,
+                "rebatesCredited": 13.006477459240163,
+                "expectancy": -7.767893196709723
+              }
+            ],
+            "score": -0.024510893531132606,
+            "eligible": false
+          },
+          {
+            "id": "ema-trend-pullback",
+            "folds": [
+              {
+                "returnPct": -0.010741537659895767,
+                "drawdown": 0.01406282954035338,
+                "closedTrades": 1,
+                "winRate": 0,
+                "netPnl": -107.41537659895832,
+                "grossFees": 14.665886711515402,
+                "rebatesCredited": 3.6664716778788504,
+                "expectancy": -107.41537659895832
+              },
+              {
+                "returnPct": -0.007578500004954549,
+                "drawdown": 0.007578500004954549,
+                "closedTrades": 1,
+                "winRate": 0,
+                "netPnl": -75.78500004954503,
+                "grossFees": 14.760991827675,
+                "rebatesCredited": 3.69024795691875,
+                "expectancy": -75.78500004954503
+              }
+            ],
+            "score": -0.024804367200249148,
+            "eligible": false
+          },
+          {
+            "id": "donchian-breakout",
+            "folds": [
+              {
                 "returnPct": 0,
                 "drawdown": 0,
                 "closedTrades": 0,
@@ -353499,164 +353580,83 @@
                 "expectancy": null
               },
               {
-                "returnPct": -0.0003292944069084115,
-                "drawdown": 0.01777745485658914,
-                "closedTrades": 3,
-                "winRate": 0.3333333333333333,
-                "netPnl": -3.29294406908258,
-                "grossFees": 40.67059318027262,
-                "rebatesCredited": 10.167648295068155,
-                "expectancy": -1.0976480230275267
-              }
-            ],
-            "score": -0.018106749263497552,
-            "eligible": false
-          },
-          {
-            "id": "pattern-confirmation",
-            "folds": [
-              {
-                "returnPct": 0.008792254545204378,
-                "drawdown": 0.010837633678512794,
-                "closedTrades": 5,
-                "winRate": 0.6,
-                "netPnl": 87.92254545204459,
-                "grossFees": 59.73073770231237,
-                "rebatesCredited": 14.932684425578092,
-                "expectancy": 17.58450909040892
-              },
-              {
-                "returnPct": -0.0002698250307525086,
-                "drawdown": 0.021830856279192845,
-                "closedTrades": 3,
-                "winRate": 0.3333333333333333,
-                "netPnl": -2.6982503075232103,
-                "grossFees": 40.91500873350638,
-                "rebatesCredited": 10.228752183376596,
-                "expectancy": -0.8994167691744034
-              }
-            ],
-            "score": -0.022100681309945355,
-            "eligible": false
-          },
-          {
-            "id": "ema-trend-pullback",
-            "folds": [
-              {
-                "returnPct": -0.010687197577091684,
-                "drawdown": 0.014008671896499958,
-                "closedTrades": 1,
-                "winRate": 0,
-                "netPnl": -106.87197577091679,
-                "grossFees": 14.667520590226628,
-                "rebatesCredited": 3.666880147556657,
-                "expectancy": -106.87197577091679
-              },
-              {
-                "returnPct": -0.007583282240178778,
-                "drawdown": 0.007583282240178778,
-                "closedTrades": 1,
-                "winRate": 0,
-                "netPnl": -75.8328224017873,
-                "grossFees": 14.760848037089456,
-                "rebatesCredited": 3.690212009272364,
-                "expectancy": -75.8328224017873
-              }
-            ],
-            "score": -0.02469586947359164,
-            "eligible": false
-          },
-          {
-            "id": "donchian-breakout",
-            "folds": [
-              {
-                "returnPct": -0.006923413971049013,
-                "drawdown": 0.006923413971049013,
-                "closedTrades": 1,
-                "winRate": 0,
-                "netPnl": -69.23413971048987,
-                "grossFees": 14.780688726715006,
-                "rebatesCredited": 3.6951721816787515,
-                "expectancy": -69.23413971048987
-              },
-              {
-                "returnPct": -0.014025945766349105,
-                "drawdown": 0.014025945766349105,
+                "returnPct": -0.01404799671661167,
+                "drawdown": 0.01404799671661167,
                 "closedTrades": 2,
                 "winRate": 0,
-                "netPnl": -140.25945766349193,
-                "grossFees": 29.44375309996391,
-                "rebatesCredited": 7.3609382749909775,
-                "expectancy": -70.12972883174596
+                "netPnl": -140.47996716611507,
+                "grossFees": 29.44289972344911,
+                "rebatesCredited": 7.360724930862277,
+                "expectancy": -70.23998358305754
               }
             ],
-            "score": -0.02805189153269821,
+            "score": -0.02809599343322334,
             "eligible": false
           },
           {
             "id": "regime-block+ml-filter",
             "folds": [
               {
-                "returnPct": -0.013754205468780492,
-                "drawdown": 0.013754205468780492,
+                "returnPct": -0.013390865723177376,
+                "drawdown": 0.013390865723177376,
                 "closedTrades": 4,
                 "winRate": 0.25,
-                "netPnl": -137.5420546878044,
-                "grossFees": 51.68778960687514,
-                "rebatesCredited": 12.921947401718786,
-                "expectancy": -34.3855136719511
+                "netPnl": -133.90865723177427,
+                "grossFees": 51.69944961683741,
+                "rebatesCredited": 12.924862404209353,
+                "expectancy": -33.47716430794357
               },
               {
-                "returnPct": -0.03140988476417078,
-                "drawdown": 0.03140988476417078,
+                "returnPct": -0.030565783308493702,
+                "drawdown": 0.03112627658675644,
                 "closedTrades": 6,
                 "winRate": 0.16666666666666666,
-                "netPnl": -314.09884764170783,
-                "grossFees": 80.36383833871807,
-                "rebatesCredited": 20.090959584679517,
-                "expectancy": -52.34980794028464
+                "netPnl": -305.6578330849385,
+                "grossFees": 80.4535159327325,
+                "rebatesCredited": 20.113378983183125,
+                "expectancy": -50.942972180823084
               }
             ],
-            "score": -0.06281976952834156,
+            "score": -0.061692059895250145,
             "eligible": false
           }
         ],
         "finalTest": {
           "candidate": {
-            "returnPct": -0.0024738868955628277,
+            "returnPct": -0.0019282071427667688,
             "drawdown": 0.017852835964870733,
             "closedTrades": 6,
             "winRate": 0.5,
-            "netPnl": -24.738868955626643,
-            "grossFees": 74.24948684244559,
-            "rebatesCredited": 18.562371710611398,
-            "expectancy": -4.123144825937774
+            "netPnl": -19.28207142766686,
+            "grossFees": 70.47869600028865,
+            "rebatesCredited": 17.619674000072163,
+            "expectancy": -3.21367857127781
           },
           "baseline": {
-            "returnPct": 0.008481813793772199,
-            "drawdown": 0.0193601570403346,
+            "returnPct": 0.0071191535590911376,
+            "drawdown": 0.01900301736262103,
             "closedTrades": 9,
             "winRate": 0.5555555555555556,
-            "netPnl": 84.81813793771832,
-            "grossFees": 112.12400467800731,
-            "rebatesCredited": 28.031001169501828,
-            "expectancy": 9.424237548635368
+            "netPnl": 71.19153559091468,
+            "grossFees": 108.0358388566104,
+            "rebatesCredited": 27.0089597141526,
+            "expectancy": 7.9101706212127425
           }
         },
         "stress": {
-          "returnPct": -0.005328173033559687,
+          "returnPct": -0.004564806597549978,
           "drawdown": 0.01878736644321876,
           "closedTrades": 6,
           "winRate": 0.5,
-          "netPnl": -53.28173033559766,
-          "grossFees": 74.14023242112,
+          "netPnl": -45.64806597550002,
+          "grossFees": 70.38351754764561,
           "rebatesCredited": 0,
-          "expectancy": -8.880288389266276
+          "expectancy": -7.608010995916669
         },
         "passed": false,
-        "selectionEnd": 1795190400,
+        "selectionEnd": 1795201200,
         "historyStart": 1792533600,
-        "registeredAt": "2026-11-30T23:27:36.309Z",
+        "registeredAt": "2026-12-01T02:06:59.342Z",
         "reason": "No approach beat the current rules on the unseen newest 25%; current rules kept and every losing experiment recorded."
       },
       "AVAX-USD": {
@@ -353670,189 +353670,162 @@
             "id": "current",
             "folds": [
               {
-                "returnPct": -0.006844167343947629,
-                "drawdown": 0.01348112833398903,
-                "closedTrades": 6,
-                "winRate": 0.5,
-                "netPnl": -68.4416734394764,
-                "grossFees": 74.30624207805965,
-                "rebatesCredited": 18.576560519514913,
-                "expectancy": -11.406945573246068
+                "returnPct": -0.00816162870366643,
+                "drawdown": 0.013536776190768507,
+                "closedTrades": 7,
+                "winRate": 0.42857142857142855,
+                "netPnl": -81.61628703666295,
+                "grossFees": 89.15534155269549,
+                "rebatesCredited": 22.288835388173872,
+                "expectancy": -11.659469576666137
               },
               {
-                "returnPct": -0.006632455773025504,
-                "drawdown": 0.024812985138924937,
+                "returnPct": -0.01083625178087932,
+                "drawdown": 0.027963626310363275,
                 "closedTrades": 8,
-                "winRate": 0.625,
-                "netPnl": -66.32455773025265,
-                "grossFees": 100.58225057920859,
-                "rebatesCredited": 25.145562644802148,
-                "expectancy": -8.290569716281581
+                "winRate": 0.5,
+                "netPnl": -108.3625178087929,
+                "grossFees": 100.1710171308374,
+                "rebatesCredited": 25.04275428270935,
+                "expectancy": -13.545314726099113
               }
             ],
-            "score": -0.03144544091195044,
+            "score": -0.03879987809124259,
             "eligible": true
           },
           {
             "id": "regime-block",
             "folds": [
               {
-                "returnPct": -0.006844167343947629,
-                "drawdown": 0.01348112833398903,
-                "closedTrades": 6,
-                "winRate": 0.5,
-                "netPnl": -68.4416734394764,
-                "grossFees": 74.30624207805965,
-                "rebatesCredited": 18.576560519514913,
-                "expectancy": -11.406945573246068
+                "returnPct": -0.00816162870366643,
+                "drawdown": 0.013536776190768507,
+                "closedTrades": 7,
+                "winRate": 0.42857142857142855,
+                "netPnl": -81.61628703666295,
+                "grossFees": 89.15534155269549,
+                "rebatesCredited": 22.288835388173872,
+                "expectancy": -11.659469576666137
               },
               {
-                "returnPct": -0.006632455773025504,
-                "drawdown": 0.024812985138924937,
+                "returnPct": -0.01083625178087932,
+                "drawdown": 0.027963626310363275,
                 "closedTrades": 8,
-                "winRate": 0.625,
-                "netPnl": -66.32455773025265,
-                "grossFees": 100.58225057920859,
-                "rebatesCredited": 25.145562644802148,
-                "expectancy": -8.290569716281581
+                "winRate": 0.5,
+                "netPnl": -108.3625178087929,
+                "grossFees": 100.1710171308374,
+                "rebatesCredited": 25.04275428270935,
+                "expectancy": -13.545314726099113
               }
             ],
-            "score": -0.03144544091195044,
+            "score": -0.03879987809124259,
             "eligible": true
           },
           {
             "id": "wider-stop",
             "folds": [
               {
-                "returnPct": -0.006844167343947629,
-                "drawdown": 0.01348112833398903,
-                "closedTrades": 6,
-                "winRate": 0.5,
-                "netPnl": -68.4416734394764,
-                "grossFees": 74.30624207805965,
-                "rebatesCredited": 18.576560519514913,
-                "expectancy": -11.406945573246068
+                "returnPct": -0.00816162870366643,
+                "drawdown": 0.013536776190768507,
+                "closedTrades": 7,
+                "winRate": 0.42857142857142855,
+                "netPnl": -81.61628703666295,
+                "grossFees": 89.15534155269549,
+                "rebatesCredited": 22.288835388173872,
+                "expectancy": -11.659469576666137
               },
               {
-                "returnPct": -0.006632455773025504,
-                "drawdown": 0.024812985138924937,
+                "returnPct": -0.01083625178087932,
+                "drawdown": 0.027963626310363275,
                 "closedTrades": 8,
-                "winRate": 0.625,
-                "netPnl": -66.32455773025265,
-                "grossFees": 100.58225057920859,
-                "rebatesCredited": 25.145562644802148,
-                "expectancy": -8.290569716281581
+                "winRate": 0.5,
+                "netPnl": -108.3625178087929,
+                "grossFees": 100.1710171308374,
+                "rebatesCredited": 25.04275428270935,
+                "expectancy": -13.545314726099113
               }
             ],
-            "score": -0.03144544091195044,
-            "eligible": true
-          },
-          {
-            "id": "longer-hold",
-            "folds": [
-              {
-                "returnPct": -0.014125727171964171,
-                "drawdown": 0.01594979006964677,
-                "closedTrades": 13,
-                "winRate": 0.3076923076923077,
-                "netPnl": -141.2572717196424,
-                "grossFees": 159.11778436416415,
-                "rebatesCredited": 39.77944609104104,
-                "expectancy": -10.86594397843403
-              },
-              {
-                "returnPct": -0.018812163128227803,
-                "drawdown": 0.02174884085318157,
-                "closedTrades": 18,
-                "winRate": 0.3333333333333333,
-                "netPnl": -188.12163128227823,
-                "grossFees": 199.74279484005194,
-                "rebatesCredited": 49.935698710012986,
-                "expectancy": -10.451201737904347
-              }
-            ],
-            "score": -0.04056100398140937,
+            "score": -0.03879987809124259,
             "eligible": true
           },
           {
             "id": "regime-block+ml-filter",
             "folds": [
               {
-                "returnPct": -0.003072859890510881,
-                "drawdown": 0.011374896879998413,
+                "returnPct": -0.003270226041494243,
+                "drawdown": 0.01159266491269882,
                 "closedTrades": 6,
                 "winRate": 0.5,
-                "netPnl": -30.728598905107944,
-                "grossFees": 74.50438224040519,
-                "rebatesCredited": 18.626095560101298,
-                "expectancy": -5.121433150851324
+                "netPnl": -32.70226041494104,
+                "grossFees": 74.50488502935748,
+                "rebatesCredited": 18.62622125733937,
+                "expectancy": -5.4503767358235065
               },
               {
-                "returnPct": -0.014885794329464625,
-                "drawdown": 0.026075795773789098,
+                "returnPct": -0.013914205066228532,
+                "drawdown": 0.026247711650725872,
                 "closedTrades": 9,
                 "winRate": 0.4444444444444444,
-                "netPnl": -148.85794329464642,
-                "grossFees": 114.44728557475227,
-                "rebatesCredited": 28.611821393688068,
-                "expectancy": -16.539771477182935
+                "netPnl": -139.14205066228632,
+                "grossFees": 114.58297624714855,
+                "rebatesCredited": 28.645744061787138,
+                "expectancy": -15.460227851365147
               }
             ],
-            "score": -0.040961590103253724,
+            "score": -0.040161916716954404,
             "eligible": true
           },
           {
-            "id": "aggressive-day-hold+regime-block",
+            "id": "longer-hold",
             "folds": [
               {
-                "returnPct": -0.023543219556163602,
-                "drawdown": 0.027660797514981832,
-                "closedTrades": 5,
-                "winRate": 0.2,
-                "netPnl": -235.43219556163683,
-                "grossFees": 69.8808336652765,
-                "rebatesCredited": 17.470208416319124,
-                "expectancy": -47.08643911232737
+                "returnPct": -0.0160384224875108,
+                "drawdown": 0.016966833183595736,
+                "closedTrades": 14,
+                "winRate": 0.2857142857142857,
+                "netPnl": -160.3842248751088,
+                "grossFees": 169.99868856652427,
+                "rebatesCredited": 42.499672141631066,
+                "expectancy": -11.456016062507771
               },
               {
-                "returnPct": -0.04356085857908219,
-                "drawdown": 0.04590351281806285,
-                "closedTrades": 6,
-                "winRate": 0,
-                "netPnl": -435.60858579082225,
-                "grossFees": 79.89173408864848,
-                "rebatesCredited": 19.97293352216212,
-                "expectancy": -72.60143096513704
+                "returnPct": -0.022930179418047193,
+                "drawdown": 0.024738347281230776,
+                "closedTrades": 18,
+                "winRate": 0.2777777777777778,
+                "netPnl": -229.3017941804732,
+                "grossFees": 198.87118707073853,
+                "rebatesCredited": 49.71779676768463,
+                "expectancy": -12.738988565581844
               }
             ],
-            "score": -0.08946437139714504,
+            "score": -0.04766852669927797,
             "eligible": true
           },
           {
             "id": "aggressive-day-hold",
             "folds": [
               {
-                "returnPct": -0.0054426396256145385,
-                "drawdown": 0.026068300176808282,
-                "closedTrades": 11,
-                "winRate": 0.36363636363636365,
-                "netPnl": -54.42639625614707,
-                "grossFees": 144.97679767865006,
-                "rebatesCredited": 36.244199419662515,
-                "expectancy": -4.947854205104279
+                "returnPct": -0.029230139982428956,
+                "drawdown": 0.0419777527772088,
+                "closedTrades": 13,
+                "winRate": 0.3076923076923077,
+                "netPnl": -292.30139982428807,
+                "grossFees": 175.8694032418991,
+                "rebatesCredited": 43.96735081047478,
+                "expectancy": -22.484723063406776
               },
               {
-                "returnPct": -0.06568818368365537,
-                "drawdown": 0.07112035476395524,
-                "closedTrades": 12,
-                "winRate": 0.16666666666666666,
-                "netPnl": -656.8818368365485,
-                "grossFees": 158.29781264261118,
-                "rebatesCredited": 39.574453160652794,
-                "expectancy": -54.74015306971237
+                "returnPct": -0.0826421748644605,
+                "drawdown": 0.08822297955034496,
+                "closedTrades": 14,
+                "winRate": 0.21428571428571427,
+                "netPnl": -826.4217486446007,
+                "grossFees": 185.5715366729157,
+                "rebatesCredited": 46.392884168228925,
+                "expectancy": -59.030124903185765
               }
             ],
-            "score": -0.1368085384476106,
+            "score": -0.17086515441480546,
             "eligible": true
           },
           {
@@ -353940,14 +353913,14 @@
             "id": "higher-reward",
             "folds": [
               {
-                "returnPct": 0.005634996366633459,
+                "returnPct": 0.005665414091947241,
                 "drawdown": 0.0068737729131341015,
                 "closedTrades": 1,
                 "winRate": 1,
-                "netPnl": 56.3499636663344,
-                "grossFees": 11.313603696816948,
-                "rebatesCredited": 2.828400924204237,
-                "expectancy": 56.3499636663344
+                "netPnl": 56.65414091947091,
+                "grossFees": 11.314060476573879,
+                "rebatesCredited": 2.8285151191434696,
+                "expectancy": 56.65414091947091
               },
               {
                 "returnPct": 0,
@@ -353960,48 +353933,21 @@
                 "expectancy": null
               }
             ],
-            "score": -0.001238776546500643,
-            "eligible": false
-          },
-          {
-            "id": "ema-trend-pullback",
-            "folds": [
-              {
-                "returnPct": -0.0051513929882537925,
-                "drawdown": 0.011326617734873206,
-                "closedTrades": 2,
-                "winRate": 0.5,
-                "netPnl": -51.51392988253933,
-                "grossFees": 26.062853182069908,
-                "rebatesCredited": 6.515713295517477,
-                "expectancy": -25.756964941269665
-              },
-              {
-                "returnPct": -0.005112340627375124,
-                "drawdown": 0.0117662952935154,
-                "closedTrades": 2,
-                "winRate": 0.5,
-                "netPnl": -51.12340627375085,
-                "grossFees": 26.063919972892883,
-                "rebatesCredited": 6.515979993223221,
-                "expectancy": -25.561703136875426
-              }
-            ],
-            "score": -0.016878635920890527,
+            "score": -0.0012083588211868604,
             "eligible": false
           },
           {
             "id": "pattern-confirmation",
             "folds": [
               {
-                "returnPct": -0.011409125664496242,
-                "drawdown": 0.011409125664496242,
-                "closedTrades": 1,
-                "winRate": 0,
-                "netPnl": -114.09125664496102,
-                "grossFees": 14.645813907568513,
-                "rebatesCredited": 3.6614534768921283,
-                "expectancy": -114.09125664496102
+                "returnPct": -0.008083720209085368,
+                "drawdown": 0.014569885224419217,
+                "closedTrades": 3,
+                "winRate": 0.3333333333333333,
+                "netPnl": -80.8372020908544,
+                "grossFees": 37.18764017966401,
+                "rebatesCredited": 9.296910044916002,
+                "expectancy": -26.9457340302848
               },
               {
                 "returnPct": 0,
@@ -354014,34 +353960,88 @@
                 "expectancy": null
               }
             ],
-            "score": -0.022818251328992484,
+            "score": -0.022653605433504587,
+            "eligible": false
+          },
+          {
+            "id": "ema-trend-pullback",
+            "folds": [
+              {
+                "returnPct": -0.00838455760654142,
+                "drawdown": 0.014539713452204422,
+                "closedTrades": 2,
+                "winRate": 0.5,
+                "netPnl": -83.84557606541523,
+                "grossFees": 25.965639512765346,
+                "rebatesCredited": 6.4914098781913365,
+                "expectancy": -41.922788032707615
+              },
+              {
+                "returnPct": -0.006348650560144415,
+                "drawdown": 0.011984309634693475,
+                "closedTrades": 2,
+                "winRate": 0.5,
+                "netPnl": -63.48650560144448,
+                "grossFees": 26.026808121664402,
+                "rebatesCredited": 6.5067020304161005,
+                "expectancy": -31.74325280072224
+              }
+            ],
+            "score": -0.022924271058745845,
             "eligible": false
           },
           {
             "id": "donchian-breakout",
             "folds": [
               {
-                "returnPct": -0.0051122208611519455,
-                "drawdown": 0.008671667879915185,
+                "returnPct": -0.005081301559886924,
+                "drawdown": 0.00872621108363146,
                 "closedTrades": 2,
                 "winRate": 0.5,
-                "netPnl": -51.12220861151977,
-                "grossFees": 25.964719324899924,
-                "rebatesCredited": 6.491179831224981,
-                "expectancy": -25.561104305759883
+                "netPnl": -50.81301559887021,
+                "grossFees": 25.96599488254521,
+                "rebatesCredited": 6.491498720636303,
+                "expectancy": -25.406507799435104
               },
               {
-                "returnPct": -0.01944356648108733,
-                "drawdown": 0.021327319420259987,
+                "returnPct": -0.01921816908607325,
+                "drawdown": 0.021045680744283916,
                 "closedTrades": 3,
                 "winRate": 0,
-                "netPnl": -194.43566481087322,
-                "grossFees": 40.448768494084774,
-                "rebatesCredited": 10.112192123521194,
-                "expectancy": -64.81188827029108
+                "netPnl": -192.18169086072993,
+                "grossFees": 40.457488132621464,
+                "rebatesCredited": 10.114372033155366,
+                "expectancy": -64.06056362024331
               }
             ],
-            "score": -0.040770885901347316,
+            "score": -0.04026384983035716,
+            "eligible": false
+          },
+          {
+            "id": "aggressive-day-hold+regime-block",
+            "folds": [
+              {
+                "returnPct": -0.0052732837345976806,
+                "drawdown": 0.017046821677478306,
+                "closedTrades": 4,
+                "winRate": 0.5,
+                "netPnl": -52.73283734597753,
+                "grossFees": 52.3403408473459,
+                "rebatesCredited": 13.085085211836475,
+                "expectancy": -13.183209336494382
+              },
+              {
+                "returnPct": -0.05045527550007737,
+                "drawdown": 0.05510532796047918,
+                "closedTrades": 7,
+                "winRate": 0.14285714285714285,
+                "netPnl": -504.5527550007729,
+                "grossFees": 94.17493763208458,
+                "rebatesCredited": 23.543734408021145,
+                "expectancy": -72.07896500011041
+              }
+            ],
+            "score": -0.10556060346055654,
             "eligible": false
           }
         ],
@@ -354078,9 +354078,9 @@
           "expectancy": -26.769361481471147
         },
         "passed": false,
-        "selectionEnd": 1795190400,
+        "selectionEnd": 1795201200,
         "historyStart": 1792533600,
-        "registeredAt": "2026-11-30T23:27:36.309Z",
+        "registeredAt": "2026-12-01T02:06:59.342Z",
         "reason": "No approach beat the current rules on the unseen newest 25%; current rules kept and every losing experiment recorded."
       }
     },
@@ -354095,6 +354095,82 @@
     "fedChallengers": []
   },
   "strategyLabHistory": [
+    {
+      "at": "2026-12-01T02:06:59.342Z",
+      "inputHash": "b6fe9fefbd47deaee118c18743b94a6abcc35f262f0867113be51c80845e21b2",
+      "adopted": [],
+      "fedChallengers": [],
+      "trend": {
+        "status": "not-validated",
+        "selected": "trend-k2-top2"
+      },
+      "decisions": {
+        "BTC-USD": {
+          "selected": "regime-block+ml-filter",
+          "decision": "keep",
+          "finalTest": {
+            "candidate": -0.011687434879415924,
+            "current": -0.02562197035151439
+          }
+        },
+        "ETH-USD": {
+          "selected": "longer-hold",
+          "decision": "keep",
+          "finalTest": {
+            "candidate": -0.024377138066965745,
+            "current": 0.005018837516243911
+          }
+        },
+        "SOL-USD": {
+          "selected": "regime-block",
+          "decision": "keep",
+          "finalTest": {
+            "candidate": -0.017487251607753204,
+            "current": -0.006839699454679431
+          }
+        },
+        "XRP-USD": {
+          "selected": "current",
+          "decision": "keep",
+          "finalTest": {
+            "candidate": -0.010850299846091002,
+            "current": -0.010850299846091002
+          }
+        },
+        "ADA-USD": {
+          "selected": "current",
+          "decision": "keep",
+          "finalTest": {
+            "candidate": 0.007782293863819541,
+            "current": 0.007782293863819541
+          }
+        },
+        "DOGE-USD": {
+          "selected": "regime-block",
+          "decision": "keep",
+          "finalTest": {
+            "candidate": -0.011047770423366092,
+            "current": -0.0015543680721430064
+          }
+        },
+        "LINK-USD": {
+          "selected": "regime-block",
+          "decision": "keep",
+          "finalTest": {
+            "candidate": -0.0019282071427667688,
+            "current": 0.0071191535590911376
+          }
+        },
+        "AVAX-USD": {
+          "selected": "current",
+          "decision": "keep",
+          "finalTest": {
+            "candidate": -0.015537124810599198,
+            "current": -0.015537124810599198
+          }
+        }
+      }
+    },
     {
       "at": "2026-11-30T23:27:36.309Z",
       "inputHash": "52b2c466f9589524eb95b5862a1a40acbe51f8101acb56d1d57711a6b97cd6c7",
