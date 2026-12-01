@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T14:37:26.668Z",
+  "generatedAt": "2026-12-01T15:47:30.123Z",
   "goal": 85000,
-  "equity": 29002.677012601678,
+  "equity": 28994.363989487003,
   "startingEquity": 30000,
-  "progressToGoal": -0.018133145225424033,
-  "returnPct": -0.033244099579944064,
+  "progressToGoal": -0.01828429110023631,
+  "returnPct": -0.03352120035043323,
   "drawdown": 0.05219326986825234,
-  "openPositions": 2,
+  "openPositions": 1,
   "last24h": {
-    "closedTrades": 4,
+    "closedTrades": 5,
     "wins": 3,
-    "winRate": 0.75,
-    "netPnl": 328.996618152013,
-    "grossFees": 60.769081036614224,
-    "rebatesCredited": 15.192270259153556
+    "winRate": 0.6,
+    "netPnl": 247.45659752651997,
+    "grossFees": 82.43764184813249,
+    "rebatesCredited": 20.60941046203312
   },
   "allTime": {
-    "closedTrades": 22,
+    "closedTrades": 23,
     "wins": 5,
-    "winRate": 0.22727272727272727,
-    "netPnl": -1041.809818960208,
-    "grossFees": 592.4223933978647,
-    "rebatesCredited": 148.10559834946616
+    "winRate": 0.21739130434782608,
+    "netPnl": -1123.3498395857011,
+    "grossFees": 614.0909542093829,
+    "rebatesCredited": 153.52273855234571
   },
-  "losingStreak": 1,
+  "losingStreak": 2,
   "rulesInUse": {
     "BTC-USD": {
       "strategy": "range",
@@ -75,7 +75,7 @@
     },
     "researcher": {
       "role": "Claude every 5h: loss analysis, backtest, rule adoption",
-      "lastRunHoursAgo": 0,
+      "lastRunHoursAgo": 1.2,
       "healthy": true,
       "sweep": {
         "at": "2026-12-01T01:56:29.039Z",
@@ -143,31 +143,31 @@
         "id": "history",
         "label": "28+ days of forward paper trading with the research team",
         "pass": false,
-        "value": "10.4 days"
+        "value": "10.5 days"
       },
       {
         "id": "sample",
         "label": "150+ closed trades in the last 28 days",
         "pass": false,
-        "value": "22 trades"
+        "value": "23 trades"
       },
       {
         "id": "winrate",
         "label": "Win rate 60%+ after fees",
         "pass": false,
-        "value": "22.7%"
+        "value": "21.7%"
       },
       {
         "id": "profit",
         "label": "Net profit after fees and rebates, profit factor 1.3+",
         "pass": false,
-        "value": "$-1041.81, PF 0.35"
+        "value": "$-1123.35, PF 0.33"
       },
       {
         "id": "weekly",
         "label": "Profitable in each of the last 4 weeks",
         "pass": false,
-        "value": "$-324 / $-717 / $0 / $0"
+        "value": "$-406 / $-717 / $0 / $0"
       },
       {
         "id": "drawdown",
@@ -198,33 +198,33 @@
   },
   "goalEstimate": {
     "goal": 85000,
-    "equity": 29002.677012601678,
+    "equity": 28994.363989487003,
     "windowDays": 30,
     "label": "Estimated time to $85,000 at the trailing 30-day growth rate (not a promise)",
     "status": "not-growing",
-    "spanDays": 10.609336435184986,
-    "dailyGrowth": -0.0031816722777526785,
+    "spanDays": 10.65798753472114,
+    "dailyGrowth": -0.0031939834527613398,
     "message": "Trailing growth is zero or negative, so no date can be estimated."
   },
   "scorecard": [
     {
       "id": "main",
       "label": "Main: range",
-      "equity": 29002.677012601678,
+      "equity": 28994.363989487003,
       "initial": 30000,
-      "netPnl": -1041.809818960208,
-      "profitFactor": 0.3514908424996172,
+      "netPnl": -1123.3498395857011,
+      "profitFactor": 0.33451192164539395,
       "maxDrawdown": 0.05219326986825234,
-      "winRate": 0.22727272727272727,
+      "winRate": 0.21739130434782608,
       "avgWin": 112.93182424813517,
-      "avgLoss": -94.49817295299317,
-      "closedTrades": 22,
-      "fees": 444.31679504839855,
-      "makerFills": 26,
+      "avgLoss": -93.7782756014654,
+      "closedTrades": 23,
+      "fees": 460.56821565703723,
+      "makerFills": 28,
       "takerFills": 18,
-      "openPositions": 2,
+      "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.03364151543215799
+      "drawdown": 0.033918502291535924
     },
     {
       "id": "trend-k2",
@@ -324,11 +324,11 @@
     {
       "id": "scout-daytrade",
       "label": "Day-trade scout: support bounce (1.5% zone), 4h hold, 1/4 risk",
-      "equity": 28100.159659751116,
+      "equity": 28114.793813797834,
       "initial": 29788.7180982152,
       "netPnl": -1688.558438464081,
       "profitFactor": 0.04040957022127151,
-      "maxDrawdown": 0.056684494878121425,
+      "maxDrawdown": 0.05762908621189655,
       "winRate": 0.14285714285714285,
       "avgWin": 17.77683443747164,
       "avgLoss": -73.31940734224865,
@@ -336,9 +336,9 @@
       "fees": 585.2280589650011,
       "makerFills": 35,
       "takerFills": 21,
-      "openPositions": 0,
+      "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.05668449487812144
+      "drawdown": 0.056193229896578156
     },
     {
       "id": "scout-dip6h",
@@ -381,7 +381,7 @@
     {
       "id": "sr-scalper",
       "label": "Support/resistance scalper v2: within 1.2% of support, 0.8R target, 4h hold (1h hold lost 17 of 18), 1/4 risk",
-      "equity": 28520.78299028232,
+      "equity": 28535.63619883582,
       "initial": 29282.647920248248,
       "netPnl": -761.8649299659353,
       "profitFactor": 0.23922398028476347,
@@ -393,33 +393,33 @@
       "fees": 410.68049756065847,
       "makerFills": 43,
       "takerFills": 7,
-      "openPositions": 0,
+      "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.02639933399010841
+      "drawdown": 0.025892296937689574
     },
     {
       "id": "owner-sr",
       "label": "Owner style: buy near support, sell at resistance (about +1.8%), all 8 coins, 24h hold, about 28% per trade",
-      "equity": 28855.69917287671,
+      "equity": 28805.85672534053,
       "initial": 29282.647920248248,
-      "netPnl": -371.4549926384318,
-      "profitFactor": 0.6532191082701954,
+      "netPnl": -460.84046674073556,
+      "profitFactor": 0.602907671808947,
       "maxDrawdown": 0.03469429854276084,
-      "winRate": 0.3684210526315789,
+      "winRate": 0.35,
       "avgWin": 99.9566934628168,
-      "avgLoss": -89.26265390651245,
-      "closedTrades": 19,
-      "fees": 372.165611563498,
-      "makerFills": 26,
-      "takerFills": 12,
+      "avgLoss": -89.272101613881,
+      "closedTrades": 20,
+      "fees": 399.2317380733327,
+      "makerFills": 27,
+      "takerFills": 13,
       "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.027111835975466514
+      "drawdown": 0.02879230564571944
     },
     {
       "id": "owner-sr-quick",
       "label": "Owner style, quick: within 1.5% of support, about +1.2% target, 12h hold, 1/4 size after 0 for 8",
-      "equity": 28208.652821485433,
+      "equity": 28238.013481851613,
       "initial": 29292.32891698057,
       "netPnl": -1042.472034333102,
       "profitFactor": 0.0467483321051357,
@@ -433,12 +433,12 @@
       "takerFills": 9,
       "openPositions": 1,
       "pause": "normal",
-      "drawdown": 0.03877010131208203
+      "drawdown": 0.03776961593733574
     },
     {
       "id": "owner-sr-swing",
       "label": "Owner style, swing: within 3.5% of support, bigger target, 48h hold",
-      "equity": 28399.876798997248,
+      "equity": 28440.67017722954,
       "initial": 29292.32891698057,
       "netPnl": -804.6730386304113,
       "profitFactor": 0.22208055997918083,
@@ -452,16 +452,16 @@
       "takerFills": 8,
       "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.03861959636175183
+      "drawdown": 0.03723867648282786
     },
     {
       "id": "owner-sr-trend",
       "label": "Owner style with market filter: only buys support when the coin is not in a downtrend",
-      "equity": 28514.73833460664,
+      "equity": 28528.062679306975,
       "initial": 29292.32891698057,
       "netPnl": -737.5299311365918,
       "profitFactor": 0.15812042203008742,
-      "maxDrawdown": 0.032878205578828125,
+      "maxDrawdown": 0.03404014573194072,
       "winRate": 0.09090909090909091,
       "avgWin": 138.5216449273544,
       "avgLoss": -87.60515760639461,
@@ -469,14 +469,14 @@
       "fees": 244.49182612781019,
       "makerFills": 12,
       "takerFills": 10,
-      "openPositions": 1,
+      "openPositions": 2,
       "pause": "normal",
-      "drawdown": 0.03145750213735132
+      "drawdown": 0.031004922353977227
     },
     {
       "id": "range-12h",
       "label": "Range, 12h window: buy 12h low zone, sell near 12h high, 12h hold, 1/4 risk",
-      "equity": 28849.84882187056,
+      "equity": 28907.192521812678,
       "initial": 28588.414338787203,
       "netPnl": 305.63969471897815,
       "profitFactor": "no losses",
@@ -490,12 +490,12 @@
       "takerFills": 0,
       "openPositions": 3,
       "pause": "normal",
-      "drawdown": 0.0017498074273077924
+      "drawdown": 0.001112731574554493
     }
   ],
   "drawdownPause": {
     "state": "normal",
-    "drawdown": 0.03364151543215799,
+    "drawdown": 0.033918502291535924,
     "peak": 30012.337528729568,
     "sizeMultiplier": 1,
     "triggeredAt": null,
