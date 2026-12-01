@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T01:56:29.039Z",
+ "at": "2026-12-01T17:32:31.262Z",
  "source": "data/history 1h (1 year)",
  "barsPerCoin": 8760,
  "days": 365,
@@ -21,35 +21,94 @@
  "best": {
   "config": {
    "strategy": "dip-6h",
-   "dipConfirm": true,
-   "dipTrend": false,
-   "dipRsi": 25,
+   "dipMode": "squeeze",
+   "dipTrend": true,
    "stopAtrMultiplier": 2,
-   "rewardRisk": 1,
-   "maxHoldHours": 72
+   "rewardRisk": 2,
+   "maxHoldHours": 96
   },
   "train": {
-   "trades": 38,
-   "winRate": 0.2894736842105263,
-   "net": -2373.32,
-   "profitFactor": 0.3
+   "trades": 2,
+   "winRate": 0.5,
+   "net": 16.21,
+   "profitFactor": 1.7
   },
   "validation": {
-   "trades": 10,
-   "winRate": 0.5,
-   "net": 132.71,
-   "profitFactor": 1.51
+   "trades": 1,
+   "winRate": 1,
+   "net": 154.18,
+   "profitFactor": 99
   },
   "unseen": {
-   "trades": 24,
-   "winRate": 0.6666666666666666,
-   "net": 847.05,
-   "profitFactor": 1.9
+   "trades": 14,
+   "winRate": 0.07142857142857142,
+   "net": -1304.64,
+   "profitFactor": 0.12
   },
-  "passesEarlier": false,
+  "passesEarlier": true,
   "passesAll": false
  },
  "top": [
+  {
+   "config": {
+    "strategy": "dip-6h",
+    "dipMode": "squeeze",
+    "dipTrend": true,
+    "stopAtrMultiplier": 2,
+    "rewardRisk": 2,
+    "maxHoldHours": 96
+   },
+   "train": {
+    "trades": 2,
+    "winRate": 0.5,
+    "net": 16.21,
+    "profitFactor": 1.7
+   },
+   "validation": {
+    "trades": 1,
+    "winRate": 1,
+    "net": 154.18,
+    "profitFactor": 99
+   },
+   "unseen": {
+    "trades": 14,
+    "winRate": 0.07142857142857142,
+    "net": -1304.64,
+    "profitFactor": 0.12
+   },
+   "passesEarlier": true,
+   "passesAll": false
+  },
+  {
+   "config": {
+    "strategy": "dip-6h",
+    "dipMode": "squeeze",
+    "dipTrend": true,
+    "stopAtrMultiplier": 2,
+    "rewardRisk": 3,
+    "maxHoldHours": 96
+   },
+   "train": {
+    "trades": 2,
+    "winRate": 0.5,
+    "net": 16.21,
+    "profitFactor": 1.7
+   },
+   "validation": {
+    "trades": 1,
+    "winRate": 1,
+    "net": 154.18,
+    "profitFactor": 99
+   },
+   "unseen": {
+    "trades": 14,
+    "winRate": 0.07142857142857142,
+    "net": -1304.64,
+    "profitFactor": 0.12
+   },
+   "passesEarlier": true,
+   "passesAll": false
+  },
   {
    "config": {
     "strategy": "dip-6h",
@@ -348,63 +407,7 @@
    },
    "passesEarlier": false,
    "passesAll": false
-  },
-  {
-   "config": {
-    "strategy": "horizontal",
-    "proximity": 0.006,
-    "maxHoldHours": 8,
-    "rewardRisk": 1.5
-   },
-   "train": {
-    "trades": 1,
-    "winRate": 0,
-    "net": -48.55,
-    "profitFactor": 0
-   },
-   "validation": {
-    "trades": 2,
-    "winRate": 0,
-    "net": -75.45,
-    "profitFactor": 0
-   },
-   "unseen": {
-    "trades": 0,
-    "winRate": null,
-    "net": 0,
-    "profitFactor": null
-   },
-   "passesEarlier": false,
-   "passesAll": false
-  },
-  {
-   "config": {
-    "strategy": "horizontal",
-    "proximity": 0.015,
-    "maxHoldHours": 8,
-    "rewardRisk": 1
-   },
-   "train": {
-    "trades": 4,
-    "winRate": 0.5,
-    "net": -77.52,
-    "profitFactor": 0.33
-   },
-   "validation": {
-    "trades": 3,
-    "winRate": 0.3333333333333333,
-    "net": -53.51,
-    "profitFactor": 0.5
-   },
-   "unseen": {
-    "trades": 0,
-    "winRate": null,
-    "net": 0,
-    "profitFactor": null
-   },
-   "passesEarlier": false,
-   "passesAll": false
   }
  ],
- "seconds": 3244.4
+ "seconds": 3541.8
 }
